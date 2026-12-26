@@ -1,0 +1,20 @@
+```{=html}
+<%
+const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+%>
+<div class="book-grid">
+<% for (const item of items) { const link = item.url || item.pdf; // tautan judul diperluas ke seluruh kartu lewat CSS %>
+<article class="book-card" <%= metadataAttrs(item) %>>
+<% if (item.image) { %><img class="cover" src="<%- item.image %>" alt="Cover of <%= esc(item.title) %>" loading="lazy"><% } else { %><span></span><% } %>
+<div>
+<h3 class="listing-title"><% if (link) { %><a class="card-link" href="<%= esc(link) %>"><%= esc(item.title) %></a><% } else { %><%= esc(item.title) %><% } %><% if (item.indonesian) { %> <span class="lang-note">[In Indonesian]</span><% } %></h3>
+<% if (item.editors) { %><p class="listing-editors">Edited by <%= esc(item.editors) %></p><% } %>
+<% if (item.chapter) { %><p class="listing-chapter">Chapter: “<%= esc(item.chapter) %>”</p><% } %>
+<p class="listing-authors"><%= item.authors %></p>
+<p class="meta"><span class="listing-publisher"><%= esc(item.publisher || "") %></span>, <span class="listing-year"><%= item.year %></span><% if (item.isbn) { %><br>ISBN <%= esc(item.isbn) %><% } %></p>
+<% if (item.summary) { %><p class="listing-summary"><%= esc(item.summary) %></p><% } %>
+</div>
+</article>
+<% } %>
+</div>
+```

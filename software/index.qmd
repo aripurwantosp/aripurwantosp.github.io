@@ -1,0 +1,15 @@
+---
+title: "Software"
+description: "R packages and Shiny apps for population data and statistical computing."
+toc: false
+page-layout: full
+listing:
+  id: software
+  contents: software.yml
+  template: software-listing.ejs
+  sort: false
+  page-size: 100
+---
+
+::: {#software}
+:::

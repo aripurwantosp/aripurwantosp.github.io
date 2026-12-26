@@ -1,0 +1,7 @@
+---
+title: "Page not found"
+toc: false
+search: false
+---
+
+This page does not exist or has moved. Go back to the [home page](/index.qmd), or use the search icon at the top.

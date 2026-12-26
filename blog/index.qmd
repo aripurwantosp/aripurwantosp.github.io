@@ -1,0 +1,21 @@
+---
+title: "Blog"
+description: "Short posts on demography, data analysis, and research workflows."
+author: ""
+toc: false
+page-layout: full
+listing:
+  id: posts
+  contents: posts
+  type: default
+  sort: "date desc"
+  categories: true
+  sort-ui: [date, title]
+  filter-ui: true
+  fields: [image, date, title, subtitle, description, categories, reading-time]
+  page-size: 10
+  feed: true
+---
+
+::: {#posts}
+:::

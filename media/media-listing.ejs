@@ -1,0 +1,25 @@
+```{=html}
+<%
+const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+// Terima "2026", "2026-06", "2026-06-30", objek Date, atau "30 June 2026" (format situs).
+const parts = (item) => {
+  const v = item.date !== undefined && item.date !== null ? item.date : item.year;
+  if (v instanceof Date) return [v.getUTCFullYear(), v.getUTCMonth() + 1, v.getUTCDate()];
+  const s = String(v);
+  const iso = s.match(/^(\d{4})(?:-(\d{1,2}))?(?:-(\d{1,2}))?/);
+  if (iso) return iso.slice(1).filter((x) => x).map(Number);
+  const text = s.match(/^(\d{1,2}) ([A-Za-z]+) (\d{4})$/);
+  if (text && MONTHS.includes(text[2])) return [Number(text[3]), MONTHS.indexOf(text[2]) + 1, Number(text[1])];
+  throw new Error("Tanggal tidak dikenali: " + s + " (" + item.title + ")");
+};
+const label = (p) => [p[2], p[1] && MONTHS[p[1] - 1], p[0]].filter((x) => x).join(" ");
+const rank = (p) => p[0] * 10000 + (p[1] || 1) * 100 + (p[2] || 1);
+const sorted = items.map((item) => ({ item, date: parts(item) })).sort((a, b) => rank(b.date) - rank(a.date));
+%>
+<ul class="media-list">
+<% for (const { item, date } of sorted) { %>
+<li><a href="<%= esc(item.url) %>"><%= esc(item.title) %></a><% if (item.indonesian) { %> <span class="lang-note">[In Indonesian]</span><% } %>, <%= esc(item.outlet) %> (<%= label(date) %>)</li>
+<% } %>
+</ul>
+```

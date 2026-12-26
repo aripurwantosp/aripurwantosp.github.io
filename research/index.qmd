@@ -1,0 +1,39 @@
+---
+title: "Research Projects"
+description: "Ongoing and completed research projects. Select Details to see funding, tasks, and outputs."
+toc: false
+page-layout: full
+aliases:
+  - /projects/index.html
+listing:
+  - id: ongoing
+    contents: projects.yml
+    include:
+      status: ongoing
+    template: project-listing.ejs
+    sort: false
+    categories: true
+    sort-ui: false
+    filter-ui: false
+    page-size: 100
+  - id: completed
+    contents: projects.yml
+    include:
+      status: completed
+    template: project-listing.ejs
+    sort: false
+    categories: true
+    sort-ui: false
+    filter-ui: false
+    page-size: 100
+---
+
+## Ongoing Projects
+
+::: {#ongoing}
+:::
+
+## Completed Projects
+
+::: {#completed}
+:::

@@ -1,0 +1,31 @@
+# Database perangkat lunak. Panduan: README.md bagian D.
+# Field opsional: image, image-alt, cran, github, docs, demo.
+
+- title: "statacompat"
+  subtitle: "Selected Stata Expression and Missing-Value Semantics in R"
+  image: "../assets/img/software/statacompat.webp"
+  image-alt: "R code comparing base R and statacompat: with a missing income, income > 10000000 returns NA in base R, while stata_gt() returns TRUE, as Stata does"
+  badges: [CRAN, R Package]
+  description: "A lightweight R package for researchers translating Stata data-management code into R. Its vectorised helpers reproduce selected Stata rules, notably that numeric missing values are larger than every number, for comparisons, inlist(), inrange(), cond(), missing(), and egen row functions."
+  install: 'install.packages("statacompat")'
+  cran: "https://CRAN.R-project.org/package=statacompat"
+  github: "https://github.com/aripurwantosp/statacompat"
+  docs: "https://cran.r-project.org/web/packages/statacompat/vignettes/stata-and-r-semantics.html"
+
+- title: "censuspyrID"
+  subtitle: "Indonesia Population Pyramid Explorer (1971–2020)"
+  image: "../assets/img/software/censuspyrid.webp"
+  badges: [CRAN, R Package, Shiny App]
+  description: "An R package and interactive Shiny app for exploring Indonesian population pyramids from the 1971–2020 censuses, with harmonized and non-harmonized provinces."
+  install: 'install.packages("censuspyrID")'
+  cran: "https://CRAN.R-project.org/package=censuspyrID"
+  github: "https://github.com/aripurwantosp/censuspyrID"
+
+- title: "estPUSek"
+  subtitle: "School-Age and Single-Year Age Population Estimates"
+  image: "../assets/img/software/estpusek.webp"
+  badges: [R Package, Shiny App, GitHub]
+  description: "A Shiny app that estimates school-age and single-year age populations from five-year age group data using Sprague coefficients."
+  install: 'remotes::install_github("aripurwantosp/estPUSek")'
+  github: "https://github.com/aripurwantosp/estPUSek"
+  docs: "https://github.com/aripurwantosp/estPUSek#readme"

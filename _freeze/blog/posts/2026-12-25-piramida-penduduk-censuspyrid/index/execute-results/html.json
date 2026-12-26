@@ -1,0 +1,17 @@
+{
+  "hash": "e2cf31b05bc529ad9c582673a2fe4812",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Menjelajahi Piramida Penduduk Indonesia dengan censuspyrID\"\nsubtitle: \"[In Indonesian]\"\nlang: id\ndescription: \"Dari data sensus ke piramida penduduk, tren umur, dan rasio ketergantungan dalam beberapa baris kode R.\"\ndate: \"2026-12-25\"\ncategories: [R, Demography, Data Viz]\ndraft: false\n---\n\nPaket [censuspyrID](https://CRAN.R-project.org/package=censuspyrID) menyediakan data penduduk Indonesia menurut umur dan jenis kelamin dari sensus 1971 sampai 2020. Tulisan ini menunjukkan cara memuat data, membuat piramida penduduk, dan membandingkan struktur umur antar-sensus.\n\n## Memuat data\n\nFungsi `load_pop_data()` memuat data dengan kode provinsi yang diharmonisasi secara bawaan. Kode wilayah `0` berarti Indonesia.\n\n\n::: {.cell}\n\n```{.r .cell-code}\nlibrary(censuspyrID)\n\nidn <- load_pop_data(harmonized = TRUE, smoothing = 1) |>\n  pop_data_by_reg(0)\n\nidn2020 <- pop_data_by_year(idn, 2020)\n```\n:::\n\n\n## Piramida penduduk 2020\n\n\n::: {.cell}\n\n```{.r .cell-code}\npyr_single(idn2020)\n```\n\n::: {.cell-output-display}\n![Piramida penduduk Indonesia, Sensus Penduduk 2020.](index_files/figure-html/fig-piramida-1.png){#fig-piramida fig-alt='Piramida penduduk Indonesia tahun 2020 menurut kelompok umur lima tahunan dan jenis kelamin.' width=672}\n:::\n:::\n\n\n## Perubahan antar-sensus\n\nMenampilkan proporsi, bukan jumlah absolut, memudahkan perbandingan struktur umur antar-tahun.\n\n\n::: {.cell}\n\n```{.r .cell-code}\npyr_trends(idn, mode = 1, use_prop = TRUE)\n```\n\n::: {.cell-output-display}\n![Piramida penduduk Indonesia antar-sensus, dalam proporsi.](index_files/figure-html/fig-tren-1.png){#fig-tren fig-alt='Kumpulan piramida penduduk Indonesia untuk setiap tahun sensus dari 1971 sampai 2020.' width=768}\n:::\n:::\n\n\n## Ringkasan angka\n\n`pop_summary()` mencetak jumlah penduduk, rasio jenis kelamin, dan rasio ketergantungan.\n\n\n::: {.cell}\n\n```{.r .cell-code}\npop_summary(idn2020)\n```\n\n::: {.cell-output .cell-output-stdout}\n\n```\n===============================\nPopulation summary\n===============================\n\nPopulation count:\n-------------------------------\nTotal   : 270,203,917 (100.00%)\nMale    : 136,661,899 ( 50.58%)\nFemale  : 133,542,018 ( 49.42%)\n0-14    : 66,362,732 ( 24.56%)\n15-64   : 187,208,756 ( 69.28%)\n65+     : 16,632,429 (  6.16%)\n\nSex ratio:\n-------------------------------\nSR      : 102.34%\n\nDependency ratio:\n-------------------------------\n0-14    :  35.45%\n65+     :   8.88%\nTotal   :  44.33%\n```\n\n\n:::\n:::\n\n\nUntuk menjelajah per provinsi tanpa menulis kode, jalankan aplikasi interaktifnya:\n\n```r\ncensuspyrID_explorer()\n```\n\nSumber data paket ini adalah IPUMS International (1971–2010) dan Sensus Penduduk 2020 (BPS).\n",
+    "supporting": [
+      "index_files"
+    ],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

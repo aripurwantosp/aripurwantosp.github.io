@@ -1,0 +1,30 @@
+---
+title: "Publications"
+description: "Books and papers: journal articles, proceedings, book chapters, working papers, and more."
+toc: false
+page-layout: full
+listing:
+  - id: book-list
+    contents: books.yml
+    template: book-listing.ejs
+    sort: "year desc"
+    page-size: 100
+  - id: paper-list
+    contents: papers.yml
+    template: paper-listing.ejs
+    sort: "year desc"
+    categories: true
+    filter-ui: [title, authors, year, venue, categories]
+    sort-ui: false
+    page-size: 500
+---
+
+## Books
+
+::: {#book-list}
+:::
+
+## Papers
+
+::: {#paper-list}
+:::

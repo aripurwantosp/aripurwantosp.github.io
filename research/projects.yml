@@ -1,0 +1,213 @@
+# Database proyek riset (sumber: CV 28 Oktober 2026). Panduan: README.md bagian E.
+# Urutan tampil mengikuti urutan berkas ini: taruh proyek TERBARU PALING ATAS.
+# status: ongoing | completed
+# Opsional: original-title, programme, funding, partners, tasks, summary, outputs, categories
+
+- title: "Grassroots Women’s Leadership for Food Security and Women’s Empowerment in Eastern Indonesia"
+  original-title: "Kepemimpinan Perempuan Akar Rumput untuk Mewujudkan Ketahanan Pangan dan Mendorong Pemberdayaan Perempuan di Indonesia Timur"
+  period: "2026–2028"
+  status: ongoing
+  role: "Member"
+  programme: "Research and Innovation for Advanced Indonesia (Riset dan Inovasi untuk Indonesia Maju)"
+  funding: "LPDP"
+  categories: [Family & Gender]
+
+- title: "RUPA Future Society: A Space for Testing Alternative Ideas"
+  original-title: "Ruang Uji Pemikiran Alternatif (RUPA) Future Society"
+  period: "2026–2027"
+  status: ongoing
+  role: "Member"
+  programme: "Strategic Innovation Research Program (Program Riset Inovasi Strategis)"
+  funding: "LPDP"
+  categories: [Social Research]
+
+- title: "Ecosystem-based Adaptation (EbA) Strategies through Multi-Criteria Analysis (MCA) for Coastal Resilience: A Living Lab Study in Bali and Ambon"
+  original-title: "Analisis Strategi Adaptasi Berbasis Ekosistem (EBA) melalui Multi-Criteria Analysis (MCA) untuk Penguatan Resiliensi Pesisir: Studi Living Lab di Bali dan Kota Ambon"
+  period: "2025"
+  status: completed
+  role: "Member"
+  funding: "Research Organization for Social Sciences and Humanities, BRIN"
+  categories: [Population & Environment]
+
+- title: "Coastal Populations and the Climate Crisis: Co-Creating Resilience Strategies for Sustainable Coastal Management in Bali and Ambon"
+  original-title: "Penduduk Pesisir dan Krisis Iklim: Co-Creation Strategi Resiliensi Dalam Pengelolaan Wilayah Pesisir Berkelanjutan di Bali dan Ambon"
+  period: "2025"
+  status: completed
+  role: "Member"
+  funding: "Research Organization for Social Sciences and Humanities, BRIN; SATREPS BRICC Project / JICA"
+  categories: [Population & Environment]
+
+- title: "Generation Z in Indonesia: Readiness, Participation, and Disparities in National and Regional Labour Markets"
+  original-title: "Generasi Z di Indonesia: Memotret Kesiapan, Partisipasi, dan Disparitas di Pasar Kerja Nasional dan Regional"
+  period: "2025"
+  status: completed
+  role: "Coordinator"
+  funding: "Research Organization for Social Sciences and Humanities, BRIN"
+  categories: [Labour]
+  outputs:
+    - type: "Preprint"
+      title: "Structural Factors Associated with NEET Among Generation Z: Multilevel Evidence from Indonesia on Digital Connectivity, Educational Provision, and Labor Markets"
+      url: "https://doi.org/10.13140/RG.2.2.34426.35522"
+
+- title: "Inclusive Innovation for Climate Change Risk Reduction in Coastal Areas: Strengthening ‘Blue Citizens’ with Virtual Reality (VR)"
+  original-title: "Inovasi Pengurangan Risiko Dampak Perubahan Iklim yang Inklusif di Kawasan Pesisir: Penguatan ‘Blue Citizen’ dengan menggunakan Virtual Reality/VR"
+  period: "2024"
+  status: completed
+  role: "Member"
+  funding: "Research Organization for Social Sciences and Humanities, BRIN; SATREPS BRICC Project / JICA"
+  categories: [Population & Environment]
+  outputs:
+    - type: "Article"
+      title: "Making Virtual Reality (VR)/Augmented Reality (AR) Possible to Strengthen Disaster Risk Reduction among Communities at Risk of Tsunami"
+      url: "https://doi.org/10.24815/ijdm.v6i2.34523"
+    - type: "Proceedings"
+      title: "Community Interaction with Mangroves as a Nature-based Solution in the Mangrove Forest of Southern Bali"
+      url: "https://doi.org/10.1088/1755-1315/1479/1/012047"
+
+- title: "Contribution of Environmental Services to the Welfare of Forest Communities and Environmental Sustainability"
+  original-title: "Kajian Kontribusi Jasa Lingkungan Terhadap Kesejahteraan Masyarakat Sekitar Hutan dan Kelestarian Lingkungan Hidup"
+  period: "2024"
+  status: completed
+  role: "Member"
+  categories: [Population & Environment]
+
+- title: "Decent Work Survey in Indonesia’s Marine Capture Fisheries Sector"
+  original-title: "Survei Kerja Layak pada Sektor Perikanan Tangkap Laut di Indonesia"
+  period: "2024"
+  status: completed
+  role: "Member; survey principal investigator for Samarinda, East Kalimantan"
+  funding: "International Labour Organization (ILO)"
+  partners: "Research Center for Population, BRIN; ILO"
+  tasks: "Developing the sampling frame, drawing the sample, supervising survey enumerators, and collecting qualitative data"
+  categories: [Labour]
+
+- title: "Impact of the Government’s Mangrove Planting Programme on Ecosystem Recovery: Socio-Economic Aspects"
+  original-title: "Kajian Dampak Pelaksanaan Kegiatan Prioritas/Bantuan Pemerintah Penanaman Mangrove terhadap Pemulihan/Rehabilitasi Ekosistem – Aspek Sosial Ekonomi"
+  period: "2023"
+  status: completed
+  role: "Member"
+  tasks: "Studying socio-economic aspects, developing socio-economic indicators and an assessment using the analytic hierarchy process (AHP), and writing up the results"
+  categories: [Population & Environment]
+
+- title: "Political Participation and Violence against Women in Politics: A Follow-up Study of Women’s NGOs within the Gender-Equal Civil Society (MSSG) Framework"
+  original-title: "Partisipasi Politik dan Kekerasan terhadap Perempuan Dalam Politik: Kajian Lanjutan Ornop Perempuan dalam Kerangka “Masyarakat Sipil Setara Gender (MSSG)”"
+  period: "2023"
+  status: completed
+  role: "Member"
+  funding: "Research Organization for Social Sciences and Humanities, BRIN"
+  partners: "FISIP Universitas Indonesia; UIN Syarif Hidayatullah Jakarta"
+  tasks: "Designing the online survey, processing and analysing data, and writing up the results"
+  categories: [Family & Gender]
+  outputs:
+    - type: "Article"
+      title: "“Dia Dikader”: Women’s NGOs roles, networks, and the agency of women’s legislative candidates in West Sumatra"
+      url: "https://doi.org/10.1080/12259276.2023.2285395"
+
+- title: "Family Database in the Asia-Pacific Region"
+  period: "2022, 2024"
+  status: completed
+  role: "Member"
+  funding: "Korea Institute for Health and Social Affairs (KIHASA)"
+  tasks: "Calculating the specified indicators from nationally representative survey data"
+  categories: [Family & Gender]
+
+- title: "Retention and Turnover of Migrant Care Workers in Long-term Care"
+  period: "2022"
+  status: completed
+  role: "Member"
+  funding: "IDE-JETRO"
+  partners: "IDE-JETRO; Research Center for Population, BRIN"
+  tasks: "Designing survey data collection and processing survey data"
+  categories: [Labour, Migration]
+
+- title: "Family Resilience Indicators among Garment Industry Workers"
+  original-title: "Indikator Ketahanan Keluarga Pada Pekerja Industri Garmen"
+  period: "2022"
+  status: completed
+  role: "Member"
+  funding: "Research Organization for Social Sciences and Humanities, BRIN"
+  tasks: "Statistical modelling and analysis, and writing up the results"
+  categories: [Family & Gender, Labour]
+  outputs:
+    - type: "Article"
+      title: "Understanding the Resilience of Garment Workers’ Families Through a Mixed-Method Approach: Surviving the Economic Hardship During the Covid-19 Pandemic in Indonesia"
+      url: "https://doi.org/10.1007/s11205-023-03277-5"
+
+- title: "Women’s Organizations for Strengthening Civil Society through the Concept of Gender-Equal Civil Society (MSSG) for an Inclusive Indonesia"
+  original-title: "Organisasi Perempuan untuk Penguatan Masyarakat Sipil Melalui Konsep Masyarakat Sipil Setara Gender (MSSG) untuk Indonesia yang Inklusif"
+  period: "2022"
+  status: completed
+  role: "Member"
+  funding: "Research Organization for Social Sciences and Humanities, BRIN"
+  partners: "FISIP Universitas Indonesia; UIN Syarif Hidayatullah Jakarta"
+  tasks: "Designing the online survey, processing and analysing data, and writing up the results"
+  categories: [Family & Gender]
+  outputs:
+    - type: "Book"
+      title: "Masyarakat Sipil Setara Gender: Meneropong Ornop Perempuan Indonesia Pasca-Reformasi"
+      url: "../publications/index.html#books"
+      indonesian: true
+
+- title: "Rapid Assessment of the Socio-Economic Impact of the COVID-19 Pandemic in Indonesia"
+  original-title: "Penelitian Kajian Cepat (Rapid Assessment/RA) Dampak Pandemi COVID-19 terhadap Aspek Sosial-Ekonomi di Indonesia"
+  period: "2020"
+  status: completed
+  role: "Member"
+  tasks: "Designing the online survey, processing and analysing data, and writing up the results"
+  categories: [Social Research]
+
+- title: "Population Resilience to Environmental Change and Disasters"
+  original-title: "Penelitian Resiliensi Penduduk Menghadapi Perubahan Lingkungan dan Bencana"
+  period: "2019"
+  status: completed
+  role: "Member"
+  funding: "Indonesian Institute of Sciences (LIPI)"
+  tasks: "Desk study, qualitative data collection, analysis, and writing up the results"
+  categories: [Population & Environment]
+  outputs:
+    - type: "Book"
+      title: "Resiliensi Penduduk Menghadapi Perubahan Lingkungan yang Berdampak pada Bencana"
+      url: "../publications/index.html#books"
+      indonesian: true
+    - type: "Proceedings"
+      title: "Community Resilience in Dealing with Flood and Haze in Jambi Province, Indonesia"
+      url: "../publications/index.html#papers"
+
+- title: "Investment, Infrastructure Development, and Their Impact on the Welfare of Indigenous Papuans"
+  original-title: "Penelitian Investasi, Pembangunan Infrastruktur, dan Dampaknya terhadap Kesejahteraan Orang Asli Papua (OAP)"
+  period: "2019"
+  status: completed
+  role: "Member"
+  funding: "Indonesian Institute of Sciences (LIPI)"
+  tasks: "Desk study, qualitative data collection in Tambrauw and Sorong Regencies (West Papua), and processing 2010 Population Census and 2015 Intercensal Population Survey (SUPAS) data to calculate the number of Indigenous Papuans"
+  categories: [Social Demography]
+  outputs:
+    - type: "Book"
+      title: "Orang Asli Papua: Kondisi Sosial Demografi dan Perubahannya"
+      url: "../publications/index.html#books"
+      indonesian: true
+    - type: "Book"
+      title: "Pendidikan Sebagai Jalan Terang"
+      url: "../publications/index.html#books"
+      indonesian: true
+    - type: "Article"
+      title: "Memahami Kualitas Sumber Daya Manusia Orang Asli Papua (OAP) Berdasarkan Pendekatan People-Centered"
+      url: "../publications/index.html#papers"
+      indonesian: true
+
+- title: "Survey on Community Readiness for the 2019 General Election"
+  original-title: "Survei Kesiapan Masyarakat Menghadapi Pemilu 2019"
+  period: "2019"
+  status: completed
+  role: "Field supervisor"
+  tasks: "Developing the sampling frame, drawing the sample, and supervising survey enumerators"
+  categories: [Social Research]
+
+- title: "Migration and Career Development of Indonesian Nurses"
+  original-title: "Penelitian Migrasi dan Pengembangan Karir Perawat Indonesia"
+  period: "2018"
+  status: completed
+  role: "Member"
+  funding: "IDE-JETRO"
+  tasks: "Survey enumeration and processing survey data"
+  categories: [Labour, Migration]

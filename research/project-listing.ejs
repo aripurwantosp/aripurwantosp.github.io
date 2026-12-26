@@ -1,0 +1,25 @@
+```{=html}
+<%
+const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const rows = [["Original title", "original-title"], ["Summary", "summary"], ["Programme", "programme"], ["Funding", "funding"], ["Partners", "partners"], ["Main tasks", "tasks"]];
+%>
+<div class="list article-list project-list">
+<% for (const item of items) { %>
+<article class="article-item" <%= metadataAttrs(item) %>>
+<div class="year listing-period"><%= esc(item.period) %></div>
+<div>
+<h3 class="listing-title"><%= esc(item.title) %></h3>
+<p class="listing-role"><%= esc(item.role) %></p>
+<% if (item.categories) { %><div class="article-tags listing-categories"><% for (const c of item.categories) { %><span class="badge-pill"><%= esc(c) %></span><% } %></div><% } %>
+<% if (item.outputs || rows.some((r) => item[r[1]])) { %><div class="article-actions">
+<details><summary class="pill">Details</summary><div class="fold"><dl>
+<% for (const r of rows) { if (item[r[1]]) { %><dt><%= r[0] %></dt><dd><%= esc(item[r[1]]) %></dd>
+<% } } %>
+<% if (item.outputs) { %><dt>Outputs</dt><dd><ul><% for (const o of item.outputs) { %><li><%= esc(o.type) %>: <a href="<%= esc(o.url) %>"><%= esc(o.title) %></a><% if (o.indonesian) { %> <span class="lang-note">[In Indonesian]</span><% } %></li><% } %></ul></dd><% } %>
+</dl></div></details>
+</div><% } %>
+</div>
+</article>
+<% } %>
+</div>
+```

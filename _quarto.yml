@@ -1,0 +1,73 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "blog/**/*.qmd"
+    - "publications/*.qmd"
+    - "software/*.qmd"
+    - "research/*.qmd"
+
+lang: en
+date-format: "D MMMM YYYY"
+
+# Hasil eksekusi kode R/Python disimpan di _freeze/ (WAJIB ikut di-commit).
+execute:
+  freeze: auto
+
+website:
+  title: "Ari PS Prasojo"
+  description: "Personal website of Ari Purwanto Sarwo Prasojo: quantitative and computational social demography, publications, software, and research projects."
+  site-url: "https://aripurwantosp.github.io"
+  favicon: assets/img/favicon.svg
+  image: assets/img/profile.jpg
+  open-graph:
+    locale: en_US
+  twitter-card:
+    card-style: summary
+  search:
+    location: navbar
+    type: overlay
+  back-to-top-navigation: true
+  page-navigation: false
+
+  navbar:
+    title: "Ari PS Prasojo"
+    pinned: true
+    collapse-below: md
+    right:
+      - text: Blog
+        href: blog/index.qmd
+      - text: Publications
+        href: publications/index.qmd
+      - text: Software
+        href: software/index.qmd
+      - text: Research
+        href: research/index.qmd
+      - text: About
+        href: about.qmd
+      - icon: github
+        href: https://github.com/aripurwantosp
+        aria-label: GitHub
+
+  page-footer:
+    border: false
+    left: "© 2026 Ari Purwanto Sarwo Prasojo"
+    right:
+      - text: RSS
+        href: blog/index.xml
+      - text: GitHub
+        href: https://github.com/aripurwantosp
+
+format:
+  html:
+    # styles-base = tata letak bersama; styles-light/dark = palet warna (harus terakhir).
+    theme:
+      light: [default, assets/styles-base.scss, assets/styles-light.scss]
+      dark: [default, assets/styles-base.scss, assets/styles-dark.scss]
+    highlight-style: github
+    include-in-header: assets/fonts.html
+    toc: true
+    code-copy: true
+    link-external-newwindow: true
+    smooth-scroll: true

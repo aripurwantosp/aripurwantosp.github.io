@@ -1,0 +1,196 @@
+/*-- scss:defaults --*/
+// Tata letak & komponen bersama. Warna diatur di styles-light/dark.scss.
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+$font-family-monospace: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
+$headings-font-family: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+$headings-font-weight: 700;
+$headings-color: $body-color;
+$border-radius: 10px;
+$border-color: $site-border;
+$card-bg: $site-card;
+$input-bg: $site-surface;
+$input-border-color: $site-border;
+$input-color: $body-color;
+$input-placeholder-color: $site-muted;
+$input-group-addon-bg: $site-surface;
+$input-group-addon-color: $site-muted;
+$code-color: $body-color;
+$code-bg: $site-code-bg;
+$code-block-bg: $site-code-bg;
+$navbar-bg: $body-bg;
+$navbar-fg: $body-color;
+$navbar-hl: $site-accent;
+$footer-bg: $body-bg;
+$footer-fg: $site-muted;
+
+/*-- scss:rules --*/
+body { line-height: 1.7; }
+h1, h2, h3, .navbar-brand { letter-spacing: -.012em; font-weight: 700; }
+h1.title { font-size: 2.4rem; font-weight: 800; }
+h2, .h2 { border-bottom: 0; font-size: 1.55rem; margin-top: 3rem; }
+.subtitle, .description { color: $site-muted; }
+.quarto-title .description { font-size: 1.1rem; max-width: 42rem; }
+
+a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible {
+  outline: 3px solid $site-amber; outline-offset: 2px;
+}
+
+// ---- Navbar & footer
+.navbar { border-bottom: 1px solid $site-border; }
+.navbar-brand { font-family: $headings-font-family; font-weight: 800; }
+.navbar .nav-link { font-weight: 500; transition: none; }
+.nav-footer { border-top: 1px solid $site-border; font-size: .9rem; }
+
+details.code-fold > summary { color: $site-muted; }
+.quarto-listing .input-group-text { background: $site-surface; color: $site-muted; border-color: $site-border; }
+
+// ---- Komponen: pill & badge
+.pills { display: flex; flex-wrap: wrap; gap: .5rem; }
+.pill, div.quarto-about-solana .about-links .about-link {
+  display: inline-flex; align-items: center; gap: .4rem;
+  padding: .3rem .9rem; border-radius: 999px;
+  border: 1px solid $site-border; background: $site-surface; color: $body-color;
+  font-size: .875rem; font-weight: 500; line-height: 1.5; text-decoration: none;
+  transition: border-color .15s, color .15s, background-color .15s;
+  &:hover { border-color: $site-accent; color: $site-accent; }
+}
+.pill-primary { background: $site-accent; border-color: $site-accent; color: $site-on-accent;
+  &:hover { color: $site-on-accent; filter: brightness(1.08); } }
+.badge-pill { display: inline-block; padding: .1rem .6rem; border-radius: 999px;
+  background: $site-accent-soft; color: $site-accent; font-size: .78rem; font-weight: 600; }
+.badge-cran { background: $site-amber-soft; color: $site-amber-text; }
+
+// ---- Komponen: kartu
+@mixin site-card {
+  background: $site-card; border: 1px solid $site-border; border-radius: 10px;
+  transition: transform .18s ease, box-shadow .18s ease;
+  &:hover { transform: translateY(-3px); box-shadow: $site-shadow; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } .book-card:hover, .software-card:hover, .quarto-grid-item:hover { transform: none !important; } }
+
+// ---- Beranda
+// Tautan profil (.about-links) ditempatkan tepat di bawah foto; bio di kolom kiri.
+div.quarto-about-solana {
+  padding-top: 1rem;
+  .about-entity { display: grid !important; grid-template-columns: minmax(0, 1fr) 15rem; grid-template-rows: auto auto 1fr;
+    column-gap: 2.5rem; align-items: start; text-align: left; }
+  .entity-contents { display: contents !important; }
+  .entity-contents > * { grid-column: 1; }
+  .about-contents { grid-row: 2 / span 2; }
+  .about-image { grid-column: 2; grid-row: 1 / span 2; margin: 0 !important; border-radius: 10px; object-fit: cover; object-position: 50% 15%; }
+  .about-entity .about-links { grid-column: 2; grid-row: 3; display: flex; flex-flow: row wrap; justify-content: center; gap: .5rem; margin: 1rem 0 0; padding-bottom: 0;
+    .about-link { width: auto; margin: 0; } }
+}
+div.quarto-about-solana h1.title { font-family: $headings-font-family; font-weight: 800; letter-spacing: -.03em;
+  font-size: clamp(2.1rem, 5vw, 3.1rem); line-height: 1.12; margin: 0 0 .75rem; }
+.hero-role { color: $site-accent; font-weight: 600; margin-bottom: 1.25rem; }
+.focus-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem 2.5rem; margin-top: 1.25rem; }
+.focus-list > * { border-top: 2px solid $site-accent; padding-top: .8rem; }
+.focus-list h3 { font-size: 1.08rem; margin: 0 0 .3rem; }
+.focus-list p { color: $site-muted; margin: 0; }
+
+// ---- Listing bawaan Quarto (blog & riset)
+.quarto-listing-default .quarto-post { border-bottom: 1px solid $site-border; padding: 1.4rem 0; margin: 0; }
+.quarto-listing .listing-title { font-family: $headings-font-family; }
+.quarto-post .metadata, .quarto-listing .listing-date, .quarto-listing .listing-reading-time { color: $site-muted; }
+.quarto-post .thumbnail-image, .quarto-listing img { border-radius: 8px; }
+.listing-categories .listing-category, .quarto-category {
+  border: 0 !important; border-radius: 999px !important; padding: .1rem .6rem !important;
+  background: $site-accent-soft; color: $site-accent !important; font-weight: 500; text-transform: none !important; opacity: 1 !important; }
+.quarto-grid-item .listing-item-img-placeholder { display: none; } // proyek tanpa gambar
+.quarto-grid-item.card { @include site-card; }
+.quarto-listing-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 1.5rem; }
+.quarto-listing-cols-2 > * { grid-column: auto !important; }
+.quarto-listing-category .category { border-radius: 999px; }
+.listing-no-matching { color: $site-muted; padding: 1rem 0; }
+
+#quarto-margin-sidebar { padding-top: 1.5rem; }
+
+.lang-note, .listing-subtitle, .quarto-title .subtitle { color: $site-muted; font-family: $font-family-sans-serif; font-size: .85rem; font-weight: 500; }
+.lang-note { white-space: nowrap; }
+
+// ---- Beranda: Updates
+.updates { list-style: none; padding: 0; margin: 0;
+  li { border-bottom: 1px solid $site-border; padding: 1.1rem 0; display: grid; grid-template-columns: 9rem 1fr; gap: .4rem 1rem; }
+  .when { display: flex; flex-direction: column; align-items: flex-start; gap: .3rem; }
+  .date { color: $site-muted; font-size: .85rem; }
+  h3 { font-size: 1.05rem; line-height: 1.4; margin: 0 0 .3rem; }
+  h3 a { color: inherit; text-decoration: none; &:hover { color: $site-accent; text-decoration: underline; } }
+  p { margin: 0 0 .3rem; font-size: .92rem; }
+  .venue { color: $site-muted; font-style: italic; } }
+.updates + p, #updates + p { margin-top: 1.25rem; }
+
+// ---- About: peta & In the Media
+.map { display: block; width: 100%; height: 320px; border: 1px solid $site-border; border-radius: 10px; margin-top: 1rem; }
+.media-list { padding-left: 1.2rem; li { margin-bottom: .6rem; } }
+
+// ---- Publications: buku
+.book-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+.book-card { @include site-card; position: relative; display: grid; grid-template-columns: 132px 1fr; gap: 1.25rem; padding: 1.25rem;
+  .cover { width: 132px; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 5px; box-shadow: 0 4px 12px rgba(0,0,0,.18); }
+  h3 { font-size: 1.05rem; line-height: 1.35; margin: 0 0 .5rem; }
+  p { margin: 0 0 .5rem; font-size: .9rem; line-height: 1.55; }
+  // Seluruh kartu bisa diklik: area tautan judul menutupi kartu.
+  .card-link { color: inherit; text-decoration: none; &::after { content: ""; position: absolute; inset: 0; border-radius: 10px; } }
+  &:hover .card-link { color: $site-accent; }
+  .card-link:focus-visible { outline: none; &::after { outline: 3px solid $site-amber; outline-offset: 2px; } }
+}
+.meta { color: $site-muted; }
+
+// ---- Publications: artikel
+.article-item { border-bottom: 1px solid $site-border; padding: 1.5rem 0; display: grid; grid-template-columns: 4rem 1fr; gap: 0 1rem;
+  .year { color: $site-accent; font-family: $headings-font-family; font-weight: 700; padding-top: .1rem; }
+  h3 { font-size: 1.1rem; line-height: 1.4; margin: 0 0 .35rem; }
+  p { margin: 0 0 .3rem; font-size: .95rem; }
+  .venue { font-style: italic; color: $site-muted; }
+  .article-tags { display: flex; flex-wrap: wrap; gap: .4rem; margin: .6rem 0; }
+  .article-actions { display: flex; flex-wrap: wrap; align-items: flex-start; }
+  .article-actions .pill { margin: 0 .5rem .5rem 0; }
+  details { display: contents; }
+  details > summary { list-style: none; cursor: pointer; }
+  details > summary::-webkit-details-marker { display: none; }
+  details[open] > summary { border-color: $site-accent; color: $site-accent; }
+  .fold { flex: 1 0 100%; order: 9; background: $site-code-bg; border-radius: 8px; padding: 1rem 1.15rem; font-size: .92rem; min-width: 0; }
+  pre.fold { white-space: pre-wrap; overflow-wrap: anywhere; margin: 0; font-size: .82rem; color: $body-color; }
+}
+
+// ---- Research: daftar proyek
+.project-list .article-item { grid-template-columns: 6.5rem 1fr;
+  dl { display: grid; grid-template-columns: 8rem 1fr; gap: .5rem 1rem; margin: 0; }
+  dt { font-weight: 600; } dd { margin: 0; min-width: 0; }
+  ul { margin: 0; padding-left: 1.1rem; }
+  .listing-role { color: $site-muted; }
+}
+
+// ---- Software
+.software-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+.software-card { @include site-card; overflow: hidden; display: flex; flex-direction: column;
+  .shot { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top left; background: #fff; border-bottom: 1px solid $site-border; }
+  .body { padding: 1.4rem; display: flex; flex-direction: column; gap: .75rem; flex: 1; }
+  h2 { font-size: 1.35rem; margin: 0; padding: 0; }
+  p { margin: 0; }
+  .badges { display: flex; flex-wrap: wrap; gap: .4rem; }
+  .install { position: relative; margin: 0; }
+  .install pre { background: $body-bg; border: 1px solid $site-border; color: $body-color; border-radius: 8px; padding: .75rem .9rem; margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; font-size: .82rem; }
+  .install code { color: inherit !important; white-space: pre-wrap !important; overflow-wrap: anywhere; }
+  .pills { margin-top: auto; padding-top: .4rem; }
+}
+
+// ---- Responsif
+@media (max-width: 991.98px) { .book-grid { grid-template-columns: 1fr; } }
+@media (max-width: 767.98px) {
+  .software-grid, .quarto-listing-cols-2 { grid-template-columns: 1fr !important; }
+  div.quarto-about-solana { padding-top: 0;
+    .about-entity { display: flex !important; flex-direction: column; align-items: stretch; }
+    .about-image { order: -2; width: 9rem !important; align-self: center; }
+    .about-entity .about-links { order: -1; margin: 1rem 0 1.5rem; }
+    h1.title, .hero-role { text-align: center; } }
+}
+@media (max-width: 575.98px) {
+  h1.title { font-size: 2rem; }
+  .focus-list { grid-template-columns: 1fr; }
+  .article-item, .project-list .article-item, .updates li { grid-template-columns: 1fr; }
+  .updates .when { flex-direction: row; align-items: center; gap: .6rem; }
+  .project-list .article-item dl { grid-template-columns: 1fr; gap: .1rem; dd { margin-bottom: .6rem; } }
+  .book-card { grid-template-columns: 96px 1fr; gap: 1rem; .cover { width: 96px; } }
+}

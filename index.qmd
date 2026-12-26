@@ -1,0 +1,91 @@
+---
+title: "Ari Purwanto Sarwo Prasojo"
+pagetitle: "Ari Purwanto Sarwo Prasojo"
+description-meta: "Junior researcher in quantitative social demography, focusing on demographic change, population health, social inequality, and disaster vulnerability and resilience at BRIN, Indonesia."
+title-block-style: none
+toc: false
+page-layout: article
+image: assets/img/profile.jpg
+about:
+  id: hero
+  template: solana
+  image: assets/img/profile.jpg
+  image-alt: "Portrait of Ari Purwanto Sarwo Prasojo"
+  image-width: 15rem
+  image-shape: rounded
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:arip003@brin.go.id
+    - icon: github
+      text: GitHub
+      href: https://github.com/aripurwantosp
+    - icon: person-badge
+      text: ORCID
+      href: https://orcid.org/0000-0002-4862-5523
+    - icon: journal-text
+      text: Scopus
+      href: "http://www.scopus.com/inward/authorDetails.url?authorID=57223964246&partnerID=MN8TOARS"
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=VaSzfgkAAAAJ
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/ari-purwanto26
+    # GANTI "#" di bawah dengan URL CV Anda.
+    - icon: file-earmark-person
+      text: CV
+      href: "assets/doc/Prasojo_CV_ID_28102026.pdf"
+listing:
+  id: updates
+  # Blog, papers, buku, dan media digabung. Pengurutan dan batas 7 item diatur di template.
+  contents:
+    - "blog/posts/*/index.qmd"
+    - publications/papers.yml
+    - publications/books.yml
+    - media/media.yml
+  template: updates/updates-listing.ejs
+  sort: false
+  page-size: 1000
+---
+
+::: {#hero}
+::: {.hero-role}
+Junior Researcher in Quantitative Social Demography
+:::
+
+I am a researcher at the Research Center for Population, [National Research and Innovation Agency (BRIN)](https://brin.go.id/), Indonesia. With a background in statistics and population economics, my research focuses on demographic change, life-course inequalities and opportunities, population health and mortality, and population vulnerability and disaster resilience. I apply statistical modelling and computational methods to examine population dynamics and social challenges. I also develop open-source [R packages and tools](software/index.qmd) to support the processing and analysis of Indonesian population data.
+:::
+
+## Research Focus
+
+::: {.focus-list}
+<div>
+
+### Demographic Change, Inequality, and Life-course Opportunities
+
+Examining how demographic processes, family structures, and socioeconomic conditions shape inequalities and opportunities across different stages of life and generations.
+
+</div>
+<div>
+
+### Population Health and Mortality
+
+Examining population health inequalities, mortality patterns, and their demographic and socioeconomic determinants, with particular attention to infant and child survival.
+
+</div>
+<div>
+
+### Population Vulnerability and Disaster Resilience
+
+Investigating population vulnerability, demographic dimensions of disaster risk, and community resilience in the context of disasters and environmental change.
+
+</div>
+:::
+
+## Updates
+
+::: {#updates}
+:::
+
+[All posts](blog/index.qmd) · [All publications](publications/index.qmd) · [In the Media](about.qmd#in-the-media)

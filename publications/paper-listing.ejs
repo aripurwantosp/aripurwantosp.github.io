@@ -1,0 +1,26 @@
+```{=html}
+<%
+const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+%>
+<div class="list article-list">
+<% for (const item of items) { %>
+<article class="article-item" <%= metadataAttrs(item) %>>
+<div class="year listing-year"><%= item.year %></div>
+<div>
+<h3 class="listing-title"><%= esc(item.title) %><% if (item.indonesian) { %> <span class="lang-note">[In Indonesian]</span><% } %></h3>
+<p class="listing-authors"><%= item.authors %></p>
+<% if (item.venue) { %><p class="venue listing-venue"><%= esc(item.venue) %></p><% } %>
+<% if (item.categories) { %><div class="article-tags listing-categories"><% for (const c of item.categories) { %><span class="badge-pill"><%= esc(c) %></span><% } %></div><% } %>
+<div class="article-actions">
+<% if (item.doi) { %><a class="pill" href="<%= esc(item.doi) %>">DOI</a><% } %>
+<% if (item.url) { %><a class="pill" href="<%= esc(item.url) %>">URL</a><% } %>
+<% if (item.pdf) { %><a class="pill" href="<%= esc(item.pdf) %>">PDF</a><% } %>
+<% if (item.code) { %><a class="pill" href="<%= esc(item.code) %>">Code</a><% } %>
+<% if (item.abstract) { %><details><summary class="pill">Abstract</summary><div class="fold"><%= esc(item.abstract) %></div></details><% } %>
+<% if (item.bibtex) { %><details><summary class="pill">BibTeX</summary><pre class="fold"><%= esc(item.bibtex.trim()) %></pre></details><% } %>
+</div>
+</div>
+</article>
+<% } %>
+</div>
+```

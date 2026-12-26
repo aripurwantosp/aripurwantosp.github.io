@@ -1,0 +1,70 @@
+---
+title: "Menjelajahi Piramida Penduduk Indonesia dengan censuspyrID"
+subtitle: "[In Indonesian]"
+lang: id
+description: "Dari data sensus ke piramida penduduk, tren umur, dan rasio ketergantungan dalam beberapa baris kode R."
+date: "2026-12-25"
+categories: [R, Demography, Data Viz]
+draft: false
+---
+
+Paket [censuspyrID](https://CRAN.R-project.org/package=censuspyrID) menyediakan data penduduk Indonesia menurut umur dan jenis kelamin dari sensus 1971 sampai 2020. Tulisan ini menunjukkan cara memuat data, membuat piramida penduduk, dan membandingkan struktur umur antar-sensus.
+
+## Memuat data
+
+Fungsi `load_pop_data()` memuat data dengan kode provinsi yang diharmonisasi secara bawaan. Kode wilayah `0` berarti Indonesia.
+
+```{r}
+#| label: data
+#| message: false
+#| warning: false
+library(censuspyrID)
+
+idn <- load_pop_data(harmonized = TRUE, smoothing = 1) |>
+  pop_data_by_reg(0)
+
+idn2020 <- pop_data_by_year(idn, 2020)
+```
+
+## Piramida penduduk 2020
+
+```{r}
+#| label: fig-piramida
+#| fig-cap: "Piramida penduduk Indonesia, Sensus Penduduk 2020."
+#| fig-alt: "Piramida penduduk Indonesia tahun 2020 menurut kelompok umur lima tahunan dan jenis kelamin."
+#| fig-width: 7
+#| fig-height: 4.5
+#| warning: false
+pyr_single(idn2020)
+```
+
+## Perubahan antar-sensus
+
+Menampilkan proporsi, bukan jumlah absolut, memudahkan perbandingan struktur umur antar-tahun.
+
+```{r}
+#| label: fig-tren
+#| fig-cap: "Piramida penduduk Indonesia antar-sensus, dalam proporsi."
+#| fig-alt: "Kumpulan piramida penduduk Indonesia untuk setiap tahun sensus dari 1971 sampai 2020."
+#| fig-width: 8
+#| fig-height: 5.5
+#| warning: false
+pyr_trends(idn, mode = 1, use_prop = TRUE)
+```
+
+## Ringkasan angka
+
+`pop_summary()` mencetak jumlah penduduk, rasio jenis kelamin, dan rasio ketergantungan.
+
+```{r}
+#| label: ringkasan
+pop_summary(idn2020)
+```
+
+Untuk menjelajah per provinsi tanpa menulis kode, jalankan aplikasi interaktifnya:
+
+```r
+censuspyrID_explorer()
+```
+
+Sumber data paket ini adalah IPUMS International (1971–2010) dan Sensus Penduduk 2020 (BPS).

@@ -1,0 +1,25 @@
+```{=html}
+<%
+const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+%>
+<div class="list software-grid">
+<% for (const item of items) { %>
+<article class="software-card" <%= metadataAttrs(item) %>>
+<% if (item.image) { %><img class="shot" src="<%- item.image %>" alt="<%= esc(item["image-alt"] || "Screenshot of " + item.title) %>" loading="lazy"><% } %>
+<div class="body">
+<div class="badges"><% for (const b of (item.badges || [])) { %><span class="badge-pill badge-<%= esc(b).toLowerCase().replace(/[^a-z]+/g, "-") %>"><%= esc(b) %></span><% } %></div>
+<div><h2 class="listing-title"><%= esc(item.title) %></h2>
+<% if (item.subtitle) { %><p class="meta"><%= esc(item.subtitle) %></p><% } %></div>
+<p><%= esc(item.description || "") %></p>
+<% if (item.install) { %><div class="install"><pre><code><%= esc(item.install) %></code></pre></div><% } %>
+<div class="pills">
+<% if (item.cran) { %><a class="pill pill-primary" href="<%= esc(item.cran) %>">CRAN</a><% } %>
+<% if (item.github) { %><a class="pill" href="<%= esc(item.github) %>">GitHub</a><% } %>
+<% if (item.docs) { %><a class="pill" href="<%= esc(item.docs) %>">Docs</a><% } %>
+<% if (item.demo) { %><a class="pill" href="<%= esc(item.demo) %>">Demo</a><% } %>
+</div>
+</div>
+</article>
+<% } %>
+</div>
+```

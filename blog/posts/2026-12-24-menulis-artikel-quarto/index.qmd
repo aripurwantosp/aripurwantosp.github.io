@@ -1,0 +1,51 @@
+---
+title: "Menulis Artikel Blog dengan Quarto: Referensi Cepat"
+subtitle: "[In Indonesian]"
+lang: id
+description: "Contoh elemen yang sering dipakai dalam tulisan akademik: persamaan, tabel, catatan kaki, dan kotak catatan."
+date: "2026-12-24"
+categories: [Quarto, Workflow]
+draft: false
+---
+
+Artikel di blog ini ditulis dengan [Quarto](https://quarto.org). Berikut elemen yang paling sering dibutuhkan, lengkap dengan hasilnya.
+
+## Persamaan
+
+Persamaan ditulis dengan sintaks LaTeX. Rasio ketergantungan, misalnya:
+
+$$
+RK = \frac{P_{0-14} + P_{65+}}{P_{15-64}} \times 100
+$$ {#eq-rk}
+
+@eq-rk membandingkan penduduk usia nonproduktif dengan penduduk usia produktif.
+
+## Tabel
+
+| Kelompok umur | Sebutan umum |
+|---------------|--------------|
+| 0–14          | Anak         |
+| 15–64         | Usia produktif |
+| 65+           | Lanjut usia  |
+
+: Tiga kelompok umur dalam rasio ketergantungan {#tbl-umur}
+
+## Kotak catatan
+
+::: {.callout-tip}
+Gunakan kotak catatan untuk informasi tambahan yang tidak perlu mengganggu alur tulisan.
+:::
+
+## Catatan kaki
+
+Catatan kaki ditulis langsung di dalam kalimat.^[Seperti ini. Nomornya diatur otomatis.]
+
+## Blok kode
+
+Blok kode memiliki tombol salin. Tulis `{r}` pada blok kode bila kodenya perlu dijalankan.
+
+```r
+rasio_ketergantungan <- function(muda, produktif, lansia) {
+  (muda + lansia) / produktif * 100
+}
+```

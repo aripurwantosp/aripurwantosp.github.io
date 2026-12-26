@@ -1,0 +1,11 @@
+/.quarto/
+/_site/
+**/*.quarto_ipynb
+.Rproj.user
+.Rhistory
+.RData
+.DS_Store
+
+# Dokumen perencanaan, tidak ikut dipublikasikan
+PRD_*.docx
+# CATATAN: _freeze/ sengaja TIDAK diabaikan; folder itu wajib di-commit.
