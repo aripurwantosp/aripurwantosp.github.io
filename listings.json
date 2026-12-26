@@ -1,0 +1,34 @@
+[
+  {
+    "listing": "/software/index.html",
+    "items": []
+  },
+  {
+    "listing": "/publications/index.html",
+    "items": []
+  },
+  {
+    "listing": "/about.html",
+    "items": []
+  },
+  {
+    "listing": "/blog/index.html",
+    "items": [
+      "/blog/posts/2026-12-25-piramida-penduduk-censuspyrid/index.html",
+      "/blog/posts/2026-12-24-menulis-artikel-quarto/index.html",
+      "/blog/posts/2025-01-01-hello-quarto/index.html"
+    ]
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/blog/posts/2025-01-01-hello-quarto/index.html",
+      "/blog/posts/2026-12-24-menulis-artikel-quarto/index.html",
+      "/blog/posts/2026-12-25-piramida-penduduk-censuspyrid/index.html"
+    ]
+  },
+  {
+    "listing": "/research/index.html",
+    "items": []
+  }
+]

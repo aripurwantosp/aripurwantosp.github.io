@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Ari PS Prasojo</title>
+<link>https://aripurwantosp.github.io/blog/</link>
+<atom:link href="https://aripurwantosp.github.io/blog/index.xml" rel="self" type="application/rss+xml"/>
+<description>Short posts on demography, data analysis, and research workflows.</description>
+<image>
+<url>https://aripurwantosp.github.io/assets/img/profile.jpg</url>
+<title>Ari PS Prasojo</title>
+<link>https://aripurwantosp.github.io/blog/</link>
+<height>192</height>
+<width>144</width>
+</image>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Thu, 24 Dec 2026 17:00:00 GMT</lastBuildDate>
+<item>
+  <title>Menjelajahi Piramida Penduduk Indonesia dengan censuspyrID</title>
+  <dc:creator>Ari Purwanto Sarwo Prasojo</dc:creator>
+  <link>https://aripurwantosp.github.io/blog/posts/2026-12-25-piramida-penduduk-censuspyrid/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>Paket <a href="https://CRAN.R-project.org/package=censuspyrID">censuspyrID</a> menyediakan data penduduk Indonesia menurut umur dan jenis kelamin dari sensus 1971 sampai 2020. Tulisan ini menunjukkan cara memuat data, membuat piramida penduduk, dan membandingkan struktur umur antar-sensus.</p>
+<section id="memuat-data" class="level2">
+<h2 class="anchored" data-anchor-id="memuat-data">Memuat data</h2>
+<p>Fungsi <code>load_pop_data()</code> memuat data dengan kode provinsi yang diharmonisasi secara bawaan. Kode wilayah <code>0</code> berarti Indonesia.</p>
+<div class="cell">
+<details class="code-fold">
+<summary>Show code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">library</span>(censuspyrID)</span>
+<span id="cb1-2"></span>
+<span id="cb1-3">idn <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">load_pop_data</span>(<span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">harmonized =</span> <span class="cn" style="color: #8f5902;
+background-color: null;
+font-style: inherit;">TRUE</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">smoothing =</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>) <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">|&gt;</span></span>
+<span id="cb1-4">  <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">pop_data_by_reg</span>(<span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">0</span>)</span>
+<span id="cb1-5"></span>
+<span id="cb1-6">idn2020 <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">pop_data_by_year</span>(idn, <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">2020</span>)</span></code></pre></div></div>
+</details>
+</div>
+</section>
+<section id="piramida-penduduk-2020" class="level2">
+<h2 class="anchored" data-anchor-id="piramida-penduduk-2020">Piramida penduduk 2020</h2>
+<div class="cell">
+<details class="code-fold">
+<summary>Show code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">pyr_single</span>(idn2020)</span></code></pre></div></div>
+</details>
+<div class="cell-output-display">
+<div id="fig-piramida" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Piramida penduduk Indonesia tahun 2020 menurut kelompok umur lima tahunan dan jenis kelamin.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-piramida-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://aripurwantosp.github.io/blog/posts/2026-12-25-piramida-penduduk-censuspyrid/index_files/figure-html/fig-piramida-1.png" class="img-fluid figure-img" alt="Piramida penduduk Indonesia tahun 2020 menurut kelompok umur lima tahunan dan jenis kelamin." width="672">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-piramida-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Gambar&nbsp;1: Piramida penduduk Indonesia, Sensus Penduduk 2020.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="perubahan-antar-sensus" class="level2">
+<h2 class="anchored" data-anchor-id="perubahan-antar-sensus">Perubahan antar-sensus</h2>
+<p>Menampilkan proporsi, bukan jumlah absolut, memudahkan perbandingan struktur umur antar-tahun.</p>
+<div class="cell">
+<details class="code-fold">
+<summary>Show code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">pyr_trends</span>(idn, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">mode =</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">1</span>, <span class="at" style="color: #657422;
+background-color: null;
+font-style: inherit;">use_prop =</span> <span class="cn" style="color: #8f5902;
+background-color: null;
+font-style: inherit;">TRUE</span>)</span></code></pre></div></div>
+</details>
+<div class="cell-output-display">
+<div id="fig-tren" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Kumpulan piramida penduduk Indonesia untuk setiap tahun sensus dari 1971 sampai 2020.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-tren-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="https://aripurwantosp.github.io/blog/posts/2026-12-25-piramida-penduduk-censuspyrid/index_files/figure-html/fig-tren-1.png" class="img-fluid figure-img" alt="Kumpulan piramida penduduk Indonesia untuk setiap tahun sensus dari 1971 sampai 2020." width="768">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-tren-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Gambar&nbsp;2: Piramida penduduk Indonesia antar-sensus, dalam proporsi.
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="ringkasan-angka" class="level2">
+<h2 class="anchored" data-anchor-id="ringkasan-angka">Ringkasan angka</h2>
+<p><code>pop_summary()</code> mencetak jumlah penduduk, rasio jenis kelamin, dan rasio ketergantungan.</p>
+<div class="cell">
+<details class="code-fold">
+<summary>Show code</summary>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">pop_summary</span>(idn2020)</span></code></pre></div></div>
+</details>
+<div class="cell-output cell-output-stdout">
+<pre><code>===============================
+Population summary
+===============================
+
+Population count:
+-------------------------------
+Total   : 270,203,917 (100.00%)
+Male    : 136,661,899 ( 50.58%)
+Female  : 133,542,018 ( 49.42%)
+0-14    : 66,362,732 ( 24.56%)
+15-64   : 187,208,756 ( 69.28%)
+65+     : 16,632,429 (  6.16%)
+
+Sex ratio:
+-------------------------------
+SR      : 102.34%
+
+Dependency ratio:
+-------------------------------
+0-14    :  35.45%
+65+     :   8.88%
+Total   :  44.33%</code></pre>
+</div>
+</div>
+<p>Untuk menjelajah per provinsi tanpa menulis kode, jalankan aplikasi interaktifnya:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><span class="fu" style="color: #4758AB;
+background-color: null;
+font-style: inherit;">censuspyrID_explorer</span>()</span></code></pre></div></div>
+<p>Sumber data paket ini adalah IPUMS International (1971–2010) dan Sensus Penduduk 2020 (BPS).</p>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>R</category>
+  <category>Demography</category>
+  <category>Data Viz</category>
+  <guid>https://aripurwantosp.github.io/blog/posts/2026-12-25-piramida-penduduk-censuspyrid/</guid>
+  <pubDate>Thu, 24 Dec 2026 17:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Menulis Artikel Blog dengan Quarto: Referensi Cepat</title>
+  <dc:creator>Ari Purwanto Sarwo Prasojo</dc:creator>
+  <link>https://aripurwantosp.github.io/blog/posts/2026-12-24-menulis-artikel-quarto/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>Artikel di blog ini ditulis dengan <a href="https://quarto.org">Quarto</a>. Berikut elemen yang paling sering dibutuhkan, lengkap dengan hasilnya.</p>
+<section id="persamaan" class="level2">
+<h2 class="anchored" data-anchor-id="persamaan">Persamaan</h2>
+<p>Persamaan ditulis dengan sintaks LaTeX. Rasio ketergantungan, misalnya:</p>
+<p><span id="eq-rk"><img src="https://latex.codecogs.com/png.latex?%0ARK%20=%20%5Cfrac%7BP_%7B0-14%7D%20+%20P_%7B65+%7D%7D%7BP_%7B15-64%7D%7D%20%5Ctimes%20100%0A%5Ctag%7B1%7D"></span></p>
+<p>Perhitungan&nbsp;1 membandingkan penduduk usia nonproduktif dengan penduduk usia produktif.</p>
+</section>
+<section id="tabel" class="level2">
+<h2 class="anchored" data-anchor-id="tabel">Tabel</h2>
+<div id="tbl-umur" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-umur-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabel&nbsp;1: Tiga kelompok umur dalam rasio ketergantungan
+</figcaption>
+<div aria-describedby="tbl-umur-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Kelompok umur</th>
+<th>Sebutan umum</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>0–14</td>
+<td>Anak</td>
+</tr>
+<tr class="even">
+<td>15–64</td>
+<td>Usia produktif</td>
+</tr>
+<tr class="odd">
+<td>65+</td>
+<td>Lanjut usia</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="kotak-catatan" class="level2">
+<h2 class="anchored" data-anchor-id="kotak-catatan">Kotak catatan</h2>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>Gunakan kotak catatan untuk informasi tambahan yang tidak perlu mengganggu alur tulisan.</p>
+</div>
+</div>
+</section>
+<section id="catatan-kaki" class="level2">
+<h2 class="anchored" data-anchor-id="catatan-kaki">Catatan kaki</h2>
+<p>Catatan kaki ditulis langsung di dalam kalimat.<sup>1</sup></p>
+</section>
+<section id="blok-kode" class="level2">
+<h2 class="anchored" data-anchor-id="blok-kode">Blok kode</h2>
+<p>Blok kode memiliki tombol salin. Tulis <code>{r}</code> pada blok kode bila kodenya perlu dijalankan.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" style="background: #f1f3f5;"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1">rasio_ketergantungan <span class="ot" style="color: #003B4F;
+background-color: null;
+font-style: inherit;">&lt;-</span> <span class="cf" style="color: #003B4F;
+background-color: null;
+font-weight: bold;
+font-style: inherit;">function</span>(muda, produktif, lansia) {</span>
+<span id="cb1-2">  (muda <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">+</span> lansia) <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">/</span> produktif <span class="sc" style="color: #5E5E5E;
+background-color: null;
+font-style: inherit;">*</span> <span class="dv" style="color: #AD0000;
+background-color: null;
+font-style: inherit;">100</span></span>
+<span id="cb1-3">}</span></code></pre></div></div>
+
+
+</section>
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a><div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document"><h2 class="anchored quarto-appendix-heading">Catatan Kaki</h2>
+
+<ol>
+<li id="fn1"><p>Seperti ini. Nomornya diatur otomatis.↩︎</p></li>
+</ol>
+</section></div> ]]></description>
+  <category>Quarto</category>
+  <category>Workflow</category>
+  <guid>https://aripurwantosp.github.io/blog/posts/2026-12-24-menulis-artikel-quarto/</guid>
+  <pubDate>Wed, 23 Dec 2026 17:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Hello, Quarto!</title>
+  <dc:creator>Ari Purwanto Sarwo Prasojo</dc:creator>
+  <link>https://aripurwantosp.github.io/blog/posts/2025-01-01-hello-quarto/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>My first post using Quarto.</p>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>Quarto</category>
+  <guid>https://aripurwantosp.github.io/blog/posts/2025-01-01-hello-quarto/</guid>
+  <pubDate>Tue, 31 Dec 2024 17:00:00 GMT</pubDate>
+</item>
+</channel>
+</rss>
