@@ -13,11 +13,9 @@
 <url>https://aripurwantosp.github.io/assets/img/profile.jpg</url>
 <title>Ari PS Prasojo</title>
 <link>https://aripurwantosp.github.io/blog/</link>
-<height>192</height>
-<width>144</width>
 </image>
-<generator>quarto-1.11.9</generator>
-<lastBuildDate>Thu, 24 Dec 2026 17:00:00 GMT</lastBuildDate>
+<generator>quarto-1.10.19</generator>
+<lastBuildDate>Fri, 25 Dec 2026 00:00:00 GMT</lastBuildDate>
 <item>
   <title>Menjelajahi Piramida Penduduk Indonesia dengan censuspyrID</title>
   <dc:creator>Ari Purwanto Sarwo Prasojo</dc:creator>
@@ -174,7 +172,7 @@ font-style: inherit;">censuspyrID_explorer</span>()</span></code></pre></div></d
   <category>Demography</category>
   <category>Data Viz</category>
   <guid>https://aripurwantosp.github.io/blog/posts/2026-12-25-piramida-penduduk-censuspyrid/</guid>
-  <pubDate>Thu, 24 Dec 2026 17:00:00 GMT</pubDate>
+  <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Menulis Artikel Blog dengan Quarto: Referensi Cepat</title>
@@ -280,7 +278,7 @@ font-style: inherit;">100</span></span>
   <category>Quarto</category>
   <category>Workflow</category>
   <guid>https://aripurwantosp.github.io/blog/posts/2026-12-24-menulis-artikel-quarto/</guid>
-  <pubDate>Wed, 23 Dec 2026 17:00:00 GMT</pubDate>
+  <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
 </item>
 <item>
   <title>Hello, Quarto!</title>
@@ -299,7 +297,7 @@ font-style: inherit;">100</span></span>
 <a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
   <category>Quarto</category>
   <guid>https://aripurwantosp.github.io/blog/posts/2025-01-01-hello-quarto/</guid>
-  <pubDate>Tue, 31 Dec 2024 17:00:00 GMT</pubDate>
+  <pubDate>Wed, 01 Jan 2025 00:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

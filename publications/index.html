@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.9">
+<meta name="generator" content="quarto-1.10.19">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -41,19 +41,18 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-df99d872f4c54f7aa56ff7441a5fca8a.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-8c4e33a7014a71d15d08e1b4dbb43596.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-df99d872f4c54f7aa56ff7441a5fca8a.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-0ae380b0d76ea21f7f587c312230f992.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-8851aaa9ee3118d28e4214841ffd2006.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-0ae380b0d76ea21f7f587c312230f992.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-4fc2dc8f078ecc94f2296af05bc26e3b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-5fcadf2c52c7561b587f19775f958a05.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-4fc2dc8f078ecc94f2296af05bc26e3b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-4dfd77c2d4f729033fe0d4a8487ad6d6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-93c33fdfd06624ecaf40b2c87063498d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-4dfd77c2d4f729033fe0d4a8487ad6d6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -90,9 +89,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-chapter','listing-authors','listing-editors','listing-year','listing-publisher','listing-isbn','listing-url','listing-image','listing-indonesian',{ data: ['index'] },{ data: ['categories'] }],
+      valueNames: ['listing-title','listing-chapter','listing-authors','listing-editors','listing-year','listing-publisher','listing-categories','listing-isbn','listing-url','listing-image','listing-indonesian',{ data: ['index'] },{ data: ['categories'] }],
       
-      searchColumns: ["listing-title","listing-chapter","listing-authors","listing-editors","listing-year","listing-publisher","listing-isbn","listing-url","listing-image","listing-indonesian"],
+      searchColumns: ["listing-title","listing-chapter","listing-authors","listing-editors","listing-year","listing-publisher","listing-categories","listing-isbn","listing-url","listing-image","listing-indonesian"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -102,6 +101,12 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
   
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
@@ -124,6 +129,12 @@ ul.task-list li input[type="checkbox"] {
       window['quarto-listing-loaded']();
     }
   });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
   </script>
 <style>html{ scroll-behavior: smooth; }</style>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -166,8 +177,6 @@ window.Quarto = {
 <meta property="og:site_name" content="Ari PS Prasojo">
 <meta property="og:locale" content="en_US">
 <meta property="og:image:alt" content="Cover of Menjadi Pemuda di Zaman yang Tak Mudah: Kompleksitas, Kerentanan, dan Upaya Menemukan Arah">
-<meta property="og:image:height" content="445">
-<meta property="og:image:width" content="300">
 <meta name="twitter:title" content="Publications – Ari PS Prasojo">
 <meta name="twitter:description" content="Books and papers: journal articles, proceedings, book chapters, working papers, and more.">
 <meta name="twitter:image" content="https://aripurwantosp.github.io/publications/covers/2025-menjadi-pemuda-di-zaman-yang-tak-mudah.jpg">
@@ -175,7 +184,7 @@ window.Quarto = {
 <meta name="twitter:image:alt" content="Cover of Menjadi Pemuda di Zaman yang Tak Mudah: Kompleksitas, Kerentanan, dan Upaya Menemukan Arah">
 </head>
 
-<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -198,7 +207,6 @@ window.Quarto = {
       for (let i=0; i < toggles.length; i++) {
         const toggle = toggles[i];
         if (toggle) {
-          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
           if (alternate) {
             toggle.classList.add("alternate");
           } else {
@@ -228,19 +236,13 @@ window.Quarto = {
       manageTransitions('#quarto-margin-sidebar .nav-link', true);
       // Switch the toggles
       setColorSchemeToggle(alternate)
-    }
-    // Hack to workaround the fact that safari doesn't
-    // properly recolor the scrollbar when toggling (#1455).
-    // Not run on load: stylesheets are set before first paint there, and
-    // scrolling would undo the scroll to a URL fragment (#14973).
-    // The one pixel nudge keeps the reader where they were.
-    const refreshSafariScrollbar = () => {
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
       if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
         manageTransitions("body", false);
-        const scrollY = window.scrollY;
-        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
+        window.scrollTo(0, 1);
         setTimeout(() => {
-          window.scrollTo(0, scrollY);
+          window.scrollTo(0, 0);
           manageTransitions("body", true);
         }, 40);
       }
@@ -334,7 +336,6 @@ window.Quarto = {
       // Read the current dark / light value
       let toAlternate = !hasAlternateSentinel();
       toggleColorMode(toAlternate);
-      refreshSafariScrollbar();
       setStyleSentinel(toAlternate);
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
@@ -349,14 +350,15 @@ window.Quarto = {
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-md " data-bs-theme="dark" aria-label="Site">
+    <nav class="navbar navbar-expand-md " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">Ari PS Prasojo</span>
     </a>
   </div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -389,9 +391,8 @@ window.Quarto = {
 </ul>
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
-  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
 </div>
-            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -400,9 +401,9 @@ window.Quarto = {
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(31)</span></div><div class="category" data-category="Qm9vayUyMENoYXB0ZXI=">Book Chapter <span class="quarto-category-count">(2)</span></div><div class="category" data-category="RmFtaWx5JTIwJTI2JTIwR2VuZGVy">Family &amp; Gender <span class="quarto-category-count">(4)</span></div><div class="category" data-category="Sm91cm5hbCUyMEFydGljbGU=">Journal Article <span class="quarto-category-count">(10)</span></div><div class="category" data-category="UG9wdWxhdGlvbiUyMCUyNiUyMEVudmlyb25tZW50">Population &amp; Environment <span class="quarto-category-count">(7)</span></div><div class="category" data-category="UG9wdWxhdGlvbiUyMCUyNiUyMEhlYWx0aA==">Population &amp; Health <span class="quarto-category-count">(3)</span></div><div class="category" data-category="UG9wdWxhdGlvbiUyMERhdGElMjBTY2llbmNl">Population Data Science <span class="quarto-category-count">(3)</span></div><div class="category" data-category="UHJlcHJpbnQ=">Preprint <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UHJvY2VlZGluZ3M=">Proceedings <span class="quarto-category-count">(10)</span></div><div class="category" data-category="U29jaWFsJTIwRGF0YSUyMFNjaWVuY2U=">Social Data Science <span class="quarto-category-count">(3)</span></div><div class="category" data-category="U29jaWFsJTIwRGVtb2dyYXBoeQ==">Social Demography <span class="quarto-category-count">(4)</span></div><div class="category" data-category="VGhlc2lz">Thesis <span class="quarto-category-count">(1)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(31)</span></div><div class="category" data-category="Qm9vaw==">Book <span class="quarto-category-count">(7)</span></div><div class="category" data-category="Qm9vayUyMENoYXB0ZXI=">Book Chapter <span class="quarto-category-count">(2)</span></div><div class="category" data-category="RGVtb2dyYXBoaWMlMjBDaGFuZ2UlMjAlMjYlMjBJbmVxdWFsaXR5">Demographic Change &amp; Inequality <span class="quarto-category-count">(10)</span></div><div class="category" data-category="R2VuZGVyJTIwJTI2JTIwQ2l2aWwlMjBTb2NpZXR5">Gender &amp; Civil Society <span class="quarto-category-count">(4)</span></div><div class="category" data-category="Sm91cm5hbCUyMEFydGljbGU=">Journal Article <span class="quarto-category-count">(10)</span></div><div class="category" data-category="TWV0aG9kcyUyMCUyNiUyMFBvcHVsYXRpb24lMjBEYXRh">Methods &amp; Population Data <span class="quarto-category-count">(8)</span></div><div class="category" data-category="UG9wdWxhdGlvbiUyMEhlYWx0aCUyMCUyNiUyME1vcnRhbGl0eQ==">Population Health &amp; Mortality <span class="quarto-category-count">(3)</span></div><div class="category" data-category="UHJlcHJpbnQ=">Preprint <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UHJvY2VlZGluZ3M=">Proceedings <span class="quarto-category-count">(10)</span></div><div class="category" data-category="VGhlc2lz">Thesis <span class="quarto-category-count">(1)</span></div><div class="category" data-category="VnVsbmVyYWJpbGl0eSUyMCUyNiUyMERpc2FzdGVyJTIwUmVzaWxpZW5jZQ==">Vulnerability &amp; Disaster Resilience <span class="quarto-category-count">(9)</span></div></div></div>
 <!-- main -->
-<main class="content column-page-left" id="quarto-document-content" tabindex="-1">
+<main class="content column-page-left" id="quarto-document-content">
 
 
 <header id="title-block-header" class="quarto-title-block default">
@@ -433,9 +434,9 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="books">Books</h2>
 <div id="listing-book-list" class="quarto-listing quarto-listing-container-custom">
 
-<div class="book-grid">
+<div class="list book-grid">
 
-<article class="book-card" data-index="0">
+<article class="book-card" data-type="Book" data-topics="Demographic Change &amp; Inequality" data-index="0" data-categories="Qm9vayUyQ0RlbW9ncmFwaGljJTIwQ2hhbmdlJTIwJTI2JTIwSW5lcXVhbGl0eQ==">
 <img class="cover" src="covers/2025-menjadi-pemuda-di-zaman-yang-tak-mudah.jpg" alt="Cover of Menjadi Pemuda di Zaman yang Tak Mudah: Kompleksitas, Kerentanan, dan Upaya Menemukan Arah" loading="lazy">
 <div>
 <h3 class="listing-title anchored"><a class="card-link" href="https://gerai.cantrikpustaka.com/product/menjadi-pemuda/">Menjadi Pemuda di Zaman yang Tak Mudah: Kompleksitas, Kerentanan, dan Upaya Menemukan Arah</a> <span class="lang-note">[In Indonesian]</span></h3>
@@ -444,10 +445,11 @@ window.Quarto = {
 <p class="listing-authors"><strong>Ari Purwanto Sarwo Prasojo</strong>, R. Saleh</p>
 <p class="meta"><span class="listing-publisher">Cantrik Pustaka</span>, <span class="listing-year">2025</span><br>ISBN 978-623-139-102-5</p>
 
+<div class="article-tags listing-categories"><span class="badge-pill">Demographic Change &amp; Inequality</span></div>
 </div>
 </article>
 
-<article class="book-card" data-index="1">
+<article class="book-card" data-type="Book" data-topics="Gender &amp; Civil Society" data-index="1" data-categories="Qm9vayUyQ0dlbmRlciUyMCUyNiUyMENpdmlsJTIwU29jaWV0eQ==">
 <img class="cover" src="covers/2024-masyarakat-sipil-setara-gender.avif" alt="Cover of Masyarakat Sipil Setara Gender: Meneropong Ornop Perempuan Indonesia Pasca-Reformasi" loading="lazy">
 <div>
 <h3 class="listing-title anchored"><a class="card-link" href="https://www.gramedia.com/products/masyarakat-sipil-setara-gender-meneropong-ornop-perempuan-pascareformasi">Masyarakat Sipil Setara Gender: Meneropong Ornop Perempuan Indonesia Pasca-Reformasi</a> <span class="lang-note">[In Indonesian]</span></h3>
@@ -455,10 +457,11 @@ window.Quarto = {
 <p class="listing-authors">Kurniawati Hastuti Dewi, Ade Latifa, Nur Iman Subono, <strong>Ari Purwanto Sarwo Prasojo</strong>, Wahyu Prasetyawan</p>
 <p class="meta"><span class="listing-publisher">Penerbit Buku Kompas</span>, <span class="listing-year">2024</span><br>ISBN 978-623-160-687-7</p>
 
+<div class="article-tags listing-categories"><span class="badge-pill">Gender &amp; Civil Society</span></div>
 </div>
 </article>
 
-<article class="book-card" data-index="2">
+<article class="book-card" data-type="Book" data-topics="Vulnerability &amp; Disaster Resilience" data-index="2" data-categories="Qm9vayUyQ1Z1bG5lcmFiaWxpdHklMjAlMjYlMjBEaXNhc3RlciUyMFJlc2lsaWVuY2U=">
 <img class="cover" src="covers/2020-resiliensi-penduduk.png" alt="Cover of Resiliensi Penduduk Menghadapi Perubahan Lingkungan yang Berdampak pada Bencana" loading="lazy">
 <div>
 <h3 class="listing-title anchored"><a class="card-link" href="https://obor.or.id/Resiliensi-Penduduk-Menghadapi-Perubahan-Lingkungan-yang-Berdampak-pada-Bencana">Resiliensi Penduduk Menghadapi Perubahan Lingkungan yang Berdampak pada Bencana</a> <span class="lang-note">[In Indonesian]</span></h3>
@@ -466,10 +469,11 @@ window.Quarto = {
 <p class="listing-authors">Ali Yansyah Abdurrahim, Deny Hidayati, Intan Adhi Perdana Putri, Herry Jogaswara, <strong>Ari Purwanto Sarwo Prasojo</strong></p>
 <p class="meta"><span class="listing-publisher">Yayasan Pustaka Obor Indonesia</span>, <span class="listing-year">2020</span><br>ISBN 978-623-321-014-0</p>
 
+<div class="article-tags listing-categories"><span class="badge-pill">Vulnerability &amp; Disaster Resilience</span></div>
 </div>
 </article>
 
-<article class="book-card" data-index="3">
+<article class="book-card" data-type="Book" data-topics="Demographic Change &amp; Inequality" data-index="3" data-categories="Qm9vayUyQ0RlbW9ncmFwaGljJTIwQ2hhbmdlJTIwJTI2JTIwSW5lcXVhbGl0eQ==">
 <img class="cover" src="covers/201920-pendidikan-jalan-terang.png" alt="Cover of Pendidikan Sebagai Jalan Terang: Membangun Pendidikan yang Responsif terhadap Kondisi Geografis, Demografi, Sosial, dan Budaya Orang Asli Papua" loading="lazy">
 <div>
 <h3 class="listing-title anchored"><a class="card-link" href="https://obor.or.id/pendidikan-sebagai-jalan-terang">Pendidikan Sebagai Jalan Terang: Membangun Pendidikan yang Responsif terhadap Kondisi Geografis, Demografi, Sosial, dan Budaya Orang Asli Papua</a> <span class="lang-note">[In Indonesian]</span></h3>
@@ -477,10 +481,11 @@ window.Quarto = {
 <p class="listing-authors">Anggi Afriansyah, Dini Dwi Kusumaningrum, Andhika Ajie Baskoro, <strong>Ari Purwanto Sarwo Prasojo</strong></p>
 <p class="meta"><span class="listing-publisher">Yayasan Pustaka Obor Indonesia</span>, <span class="listing-year">2019</span><br>ISBN 978-602-433-884-8</p>
 
+<div class="article-tags listing-categories"><span class="badge-pill">Demographic Change &amp; Inequality</span></div>
 </div>
 </article>
 
-<article class="book-card" data-index="4">
+<article class="book-card" data-type="Book" data-topics="Demographic Change &amp; Inequality" data-index="4" data-categories="Qm9vayUyQ0RlbW9ncmFwaGljJTIwQ2hhbmdlJTIwJTI2JTIwSW5lcXVhbGl0eQ==">
 <img class="cover" src="covers/201920-orang-asli-papua.png" alt="Cover of Orang Asli Papua: Kondisi Sosial Demografi dan Perubahannya" loading="lazy">
 <div>
 <h3 class="listing-title anchored"><a class="card-link" href="https://obor.or.id/Orang-Asli-Papua">Orang Asli Papua: Kondisi Sosial Demografi dan Perubahannya</a> <span class="lang-note">[In Indonesian]</span></h3>
@@ -488,10 +493,11 @@ window.Quarto = {
 <p class="listing-authors">Haning Romdiati, Gusti Ayu Ketut Surtiari, Luh Kitty Katherina, Dwiyanti Kusumaningrum, <strong>Ari Purwanto Sarwo Prasojo</strong></p>
 <p class="meta"><span class="listing-publisher">Yayasan Pustaka Obor Indonesia</span>, <span class="listing-year">2019</span><br>ISBN 978-602-433-878-7</p>
 
+<div class="article-tags listing-categories"><span class="badge-pill">Demographic Change &amp; Inequality</span></div>
 </div>
 </article>
 
-<article class="book-card" data-index="5">
+<article class="book-card" data-type="Book" data-topics="Vulnerability &amp; Disaster Resilience" data-index="5" data-categories="Qm9vayUyQ1Z1bG5lcmFiaWxpdHklMjAlMjYlMjBEaXNhc3RlciUyMFJlc2lsaWVuY2U=">
 <img class="cover" src="covers/2019-kaji-cepat-palu.png" alt="Cover of Laporan Kaji Cepat Penanganan Pasca Bencana di Palu, Sigi dan Donggala: Pemulihan Tempat Tinggal dan Penghidupan" loading="lazy">
 <div>
 <h3 class="listing-title anchored"><a class="card-link" href="https://www.researchgate.net/publication/333745346_Laporan_Kaji_Cepat_Penanganan_Pasca_Bencana_Di_Palu_Sigi_dan_Donggala_Pemulihan_Tempat_Tinggal_dan_Penghidupan">Laporan Kaji Cepat Penanganan Pasca Bencana di Palu, Sigi dan Donggala: Pemulihan Tempat Tinggal dan Penghidupan</a> <span class="lang-note">[In Indonesian]</span></h3>
@@ -499,10 +505,11 @@ window.Quarto = {
 <p class="listing-authors">Gusti Surtiari, Deny Hidayati, Fadjri Alihar, Inayah Hidayati, Syarifah Dalimunthe, Intan Adhi Perdana Putri, Luh Katherina, Ali Abdurrahim, Lengga Pradipta, Dwiyanti Kusumaningrum, Puji Hastuti, <strong>Ari Purwanto Sarwo Prasojo</strong></p>
 <p class="meta"><span class="listing-publisher">Pusat Penelitian Kependudukan LIPI</span>, <span class="listing-year">2019</span><br>ISBN 978-623-90973-0-1</p>
 
+<div class="article-tags listing-categories"><span class="badge-pill">Vulnerability &amp; Disaster Resilience</span></div>
 </div>
 </article>
 
-<article class="book-card" data-index="6">
+<article class="book-card" data-type="Book" data-topics="Methods &amp; Population Data" data-index="6" data-categories="Qm9vayUyQ01ldGhvZHMlMjAlMjYlMjBQb3B1bGF0aW9uJTIwRGF0YQ==">
 <img class="cover" src="covers/2017-sistem-fuzzy-terapan.png" alt="Cover of Sistem Fuzzy Terapan dengan Software R" loading="lazy">
 <div>
 <h3 class="listing-title anchored"><a class="card-link" href="https://books.google.co.id/books/about/Sistem_Fuzzy_Terapan_dengan_Software_R.html?id=wlhVDwAAQBAJ&amp;redir_esc=y">Sistem Fuzzy Terapan dengan Software R</a> <span class="lang-note">[In Indonesian]</span></h3>
@@ -510,6 +517,7 @@ window.Quarto = {
 <p class="listing-authors">Samingun Handoyo, <strong>Ari Purwanto Sarwo Prasojo</strong></p>
 <p class="meta"><span class="listing-publisher">UB Press</span>, <span class="listing-year">2017</span><br>ISBN 6024322046, 9786024322045</p>
 
+<div class="article-tags listing-categories"><span class="badge-pill">Methods &amp; Population Data</span></div>
 </div>
 </article>
 
@@ -529,13 +537,13 @@ window.Quarto = {
 
 <div class="list article-list">
 
-<article class="article-item" data-index="0" data-categories="Sm91cm5hbCUyMEFydGljbGUlMkNGYW1pbHklMjAlMjYlMjBHZW5kZXI=" data-listing-date-sort="1782752400000">
+<article class="article-item" data-type="Journal Article" data-topics="Gender &amp; Civil Society" data-index="0" data-categories="Sm91cm5hbCUyMEFydGljbGUlMkNHZW5kZXIlMjAlMjYlMjBDaXZpbCUyMFNvY2lldHk=" data-listing-date-sort="1782777600000">
 <div class="year listing-year">2026</div>
 <div>
 <h3 class="listing-title anchored">The Nexus of Religion, Ethnicity, and Money: Understanding Political Violence Against Women in Eastern Indonesia</h3>
 <p class="listing-authors">Kurniawati Hastuti Dewi, Fransiska Widyawati, Ade Latifa, <strong>Ari Purwanto Sarwo Prasojo</strong>, Nur Iman Subono</p>
 <p class="venue listing-venue">AL-IHKAM: Jurnal Hukum &amp; Pranata Sosial, 21(1), 29-56</p>
-<div class="article-tags listing-categories"><span class="badge-pill">Journal Article</span><span class="badge-pill">Family &amp; Gender</span></div>
+<div class="article-tags listing-categories"><span class="badge-pill">Journal Article</span><span class="badge-pill">Gender &amp; Civil Society</span></div>
 <div class="article-actions">
 <a class="pill" href="https://doi.org/10.19105/al-lhkam.v21i1.20065">DOI</a>
 <a class="pill" href="https://ejournal.uinmadura.ac.id/index.php/alihkam/article/view/20065">URL</a>
@@ -555,13 +563,13 @@ window.Quarto = {
 </div>
 </article>
 
-<article class="article-item" data-index="1" data-categories="Sm91cm5hbCUyMEFydGljbGUlMkNTb2NpYWwlMjBEYXRhJTIwU2NpZW5jZQ==">
+<article class="article-item" data-type="Journal Article" data-topics="Demographic Change &amp; Inequality" data-index="1" data-categories="Sm91cm5hbCUyMEFydGljbGUlMkNEZW1vZ3JhcGhpYyUyMENoYW5nZSUyMCUyNiUyMEluZXF1YWxpdHk=">
 <div class="year listing-year">2026</div>
 <div>
 <h3 class="listing-title anchored">Factors Associated with Financial Inclusion in Indonesia Before and During COVID-19: Evidence from Global Findex Data</h3>
 <p class="listing-authors">Puguh Prasetyoputra, Yovita Isnasari, <strong>Ari Purwanto Sarwo Prasojo</strong>, Iwan Hermawan</p>
 <p class="venue listing-venue">Statistics, Optimization &amp; Information Computing, 15(1), 93-127</p>
-<div class="article-tags listing-categories"><span class="badge-pill">Journal Article</span><span class="badge-pill">Social Data Science</span></div>
+<div class="article-tags listing-categories"><span class="badge-pill">Journal Article</span><span class="badge-pill">Demographic Change &amp; Inequality</span></div>
 <div class="article-actions">
 <a class="pill" href="https://doi.org/10.19139/soic-2310-5070-2852">DOI</a>
 <a class="pill" href="http://www.iapress.org/index.php/soic/article/view/2852">URL</a>
@@ -582,13 +590,13 @@ window.Quarto = {
 </div>
 </article>
 
-<article class="article-item" data-index="2" data-categories="UHJlcHJpbnQlMkNTb2NpYWwlMjBEZW1vZ3JhcGh5">
+<article class="article-item" data-type="Preprint" data-topics="Demographic Change &amp; Inequality" data-index="2" data-categories="UHJlcHJpbnQlMkNEZW1vZ3JhcGhpYyUyMENoYW5nZSUyMCUyNiUyMEluZXF1YWxpdHk=">
 <div class="year listing-year">2025</div>
 <div>
 <h3 class="listing-title anchored">Structural Factors Associated with NEET Among Generation Z: Multilevel Evidence from Indonesia on Digital Connectivity, Educational Provision, and Labor Markets</h3>
 <p class="listing-authors"><strong>Ari Purwanto Sarwo Prasojo</strong>, Dewi Harfina, Yulinda Nurul Aini, Riza Fatma Arifa, Lestari Agusalim, Puguh Prasetyoputra</p>
 <p class="venue listing-venue">ResearchGate</p>
-<div class="article-tags listing-categories"><span class="badge-pill">Preprint</span><span class="badge-pill">Social Demography</span></div>
+<div class="article-tags listing-categories"><span class="badge-pill">Preprint</span><span class="badge-pill">Demographic Change &amp; Inequality</span></div>
 <div class="article-actions">
 <a class="pill" href="https://doi.org/10.13140/RG.2.2.34426.35522">DOI</a>
 
@@ -604,13 +612,13 @@ window.Quarto = {
 </div>
 </article>
 
-<article class="article-item" data-index="3" data-categories="UHJvY2VlZGluZ3MlMkNQb3B1bGF0aW9uJTIwJTI2JTIwRW52aXJvbm1lbnQ=" data-listing-date-sort="1743440400000">
+<article class="article-item" data-type="Proceedings" data-topics="Vulnerability &amp; Disaster Resilience" data-index="3" data-categories="UHJvY2VlZGluZ3MlMkNWdWxuZXJhYmlsaXR5JTIwJTI2JTIwRGlzYXN0ZXIlMjBSZXNpbGllbmNl" data-listing-date-sort="1743465600000">
 <div class="year listing-year">2025</div>
 <div>
 <h3 class="listing-title anchored">Community Interaction with Mangroves as a Nature-based Solution in the Mangrove Forest of Southern Bali</h3>
 <p class="listing-authors">Syarifah Aini Dalimunthe, Gusti Ayu Ketut Surtiari, Abdul Fikri Angga Reksa, Yasuhito Jibiki, <strong>Ari Purwanto Sarwo Prasojo</strong>, Taro Arikawa</p>
 <p class="venue listing-venue">IOP Conference Series: Earth and Environmental Science, 1479(1), 012047</p>
-<div class="article-tags listing-categories"><span class="badge-pill">Proceedings</span><span class="badge-pill">Population &amp; Environment</span></div>
+<div class="article-tags listing-categories"><span class="badge-pill">Proceedings</span><span class="badge-pill">Vulnerability &amp; Disaster Resilience</span></div>
 <div class="article-actions">
 <a class="pill" href="https://doi.org/10.1088/1755-1315/1479/1/012047">DOI</a>
 
@@ -630,13 +638,13 @@ window.Quarto = {
 </div>
 </article>
 
-<article class="article-item" data-index="4" data-categories="Sm91cm5hbCUyMEFydGljbGUlMkNGYW1pbHklMjAlMjYlMjBHZW5kZXI=" data-listing-date-sort="1748710800000">
+<article class="article-item" data-type="Journal Article" data-topics="Gender &amp; Civil Society" data-index="4" data-categories="Sm91cm5hbCUyMEFydGljbGUlMkNHZW5kZXIlMjAlMjYlMjBDaXZpbCUyMFNvY2lldHk=" data-listing-date-sort="1748736000000">
 <div class="year listing-year">2025</div>
 <div>
 <h3 class="listing-title anchored">Non-Electoral Political Participation among Members of Indonesian Women’s NGOs: The Role of Gender Training, Social Bases, and Political Efficacy</h3>
 <p class="listing-authors">Kurniawati Hastuti Dewi, <strong>Ari Purwanto Sarwo Prasojo</strong>, Ade Latifa, Wahyu Prasetyawan, Fransiska Widyawati, Nur Iman Subono</p>
 <p class="venue listing-venue">Asian Women, 41(2), 43-74</p>
-<div class="article-tags listing-categories"><span class="badge-pill">Journal Article</span><span class="badge-pill">Family &amp; Gender</span></div>
+<div class="article-tags listing-categories"><span class="badge-pill">Journal Article</span><span class="badge-pill">Gender &amp; Civil Society</span></div>
 <div class="article-actions">
 <a class="pill" href="https://doi.org/10.14431/aw.2025.6.41.2.43">DOI</a>
 
@@ -654,13 +662,13 @@ window.Quarto = {
 </div>
 </article>
 
-<article class="article-item" data-index="5" data-categories="UHJvY2VlZGluZ3MlMkNQb3B1bGF0aW9uJTIwRGF0YSUyMFNjaWVuY2U=">
+<article class="article-item" data-type="Proceedings" data-topics="Methods &amp; Population Data|Demographic Change &amp; Inequality" data-index="5" data-categories="UHJvY2VlZGluZ3MlMkNNZXRob2RzJTIwJTI2JTIwUG9wdWxhdGlvbiUyMERhdGElMkNEZW1vZ3JhcGhpYyUyMENoYW5nZSUyMCUyNiUyMEluZXF1YWxpdHk=">
 <div class="year listing-year">2024</div>
 <div>
 <h3 class="listing-title anchored">Estimasi dan Komunikasi Data Penduduk Umur Sekolah Berdasarkan Proyeksi Penduduk Indonesia 2020-2050 Hasil Sensus Penduduk 2020 <span class="lang-note">[In Indonesian]</span></h3>
 <p class="listing-authors"><strong>Ari Purwanto Sarwo Prasojo</strong></p>
 <p class="venue listing-venue">Seminar Nasional Official Statistics, 2024(1), 101-110</p>
-<div class="article-tags listing-categories"><span class="badge-pill">Proceedings</span><span class="badge-pill">Population Data Science</span></div>
+<div class="article-tags listing-categories"><span class="badge-pill">Proceedings</span><span class="badge-pill">Methods &amp; Population Data</span><span class="badge-pill">Demographic Change &amp; Inequality</span></div>
 <div class="article-actions">
 <a class="pill" href="https://doi.org/10.34123/semnasoffstat.v2024i1.2021">DOI</a>
 <a class="pill" href="https://prosiding.stis.ac.id/index.php/semnasoffstat/article/view/2021">URL</a>
@@ -682,13 +690,13 @@ window.Quarto = {
 </div>
 </article>
 
-<article class="article-item" data-index="6" data-categories="Sm91cm5hbCUyMEFydGljbGUlMkNQb3B1bGF0aW9uJTIwJTI2JTIwRW52aXJvbm1lbnQ=">
+<article class="article-item" data-type="Journal Article" data-topics="Vulnerability &amp; Disaster Resilience" data-index="6" data-categories="Sm91cm5hbCUyMEFydGljbGUlMkNWdWxuZXJhYmlsaXR5JTIwJTI2JTIwRGlzYXN0ZXIlMjBSZXNpbGllbmNl">
 <div class="year listing-year">2024</div>
 <div>
 <h3 class="listing-title anchored">Making Virtual Reality (VR)/Augmented Reality (AR) Possible to Strengthen Disaster Risk Reduction among Communities at Risk of Tsunami</h3>
 <p class="listing-authors">Gusti Ayu Ketut Surtiari, Syarifah Aini Dalimunthe, Abdul Fikri Angga Reksa, Dicky Pelupessy, <strong>Ari Purwanto Sarwo Prasojo</strong>, Yasuhito Jibiki, Taro Arikawa</p>
 <p class="venue listing-venue">International Journal of Disaster Management, 6(3), 291-312</p>
-<div class="article-tags listing-categories"><span class="badge-pill">Journal Article</span><span class="badge-pill">Population &amp; Environment</span></div>
+<div class="article-tags listing-categories"><span class="badge-pill">Journal Article</span><span class="badge-pill">Vulnerability &amp; Disaster Resilience</span></div>
 <div class="article-actions">
 <a class="pill" href="https://doi.org/10.24815/ijdm.v6i2.34523">DOI</a>
 <a class="pill" href="https://jurnal.usk.ac.id/IJDM/article/view/34523">URL</a>
@@ -708,16 +716,17 @@ window.Quarto = {
 </div>
 </article>
 
-<article class="article-item" data-index="7" data-categories="Sm91cm5hbCUyMEFydGljbGUlMkNGYW1pbHklMjAlMjYlMjBHZW5kZXI=">
+<article class="article-item" data-type="Journal Article" data-topics="Demographic Change &amp; Inequality" data-index="7" data-categories="Sm91cm5hbCUyMEFydGljbGUlMkNEZW1vZ3JhcGhpYyUyMENoYW5nZSUyMCUyNiUyMEluZXF1YWxpdHk=">
 <div class="year listing-year">2024</div>
 <div>
 <h3 class="listing-title anchored">Understanding the Resilience of Garment Workers’ Families Through a Mixed-Method Approach: Surviving the Economic Hardship During the Covid-19 Pandemic in Indonesia</h3>
 <p class="listing-authors">Andhika Ajie Baskoro, Puguh Prasetyoputra, Luh Kitty Katherina, <strong>Ari Purwanto Sarwo Prasojo</strong>, Ardanareswari Ayu Pitaloka</p>
 <p class="venue listing-venue">Social Indicators Research, 175(3), 1099-1130</p>
-<div class="article-tags listing-categories"><span class="badge-pill">Journal Article</span><span class="badge-pill">Family &amp; Gender</span></div>
+<div class="article-tags listing-categories"><span class="badge-pill">Journal Article</span><span class="badge-pill">Demographic Change &amp; Inequality</span></div>
 <div class="article-actions">
 <a class="pill" href="https://doi.org/10.1007/s11205-023-03277-5">DOI</a>
 
+<a class="pill" href="https://github.com/aripurwantosp/data-and-code-for-resilience-garment-workers-families-economic-hardship-covid19-pandemic-indonesia">Code</a>
 <details><summary class="pill">Abstract</summary><div class="fold">The Covid-19 pandemic has exerted enormous economic stressors on garment workers in the form of income decline, furlough, and layoffs, affecting their families. However, research on family resilience among garment workers is limited, particularly in Indonesia. This study examines the factors associated with the resilience of garment workers’ families. We used a complementary mixed-methods approach to analyze data from the 2021 Family and Community Resilience Survey. To enrich the study, we also performed 23 in-depth interviews and two focus group discussions in Bogor and Bandung Regencies. We assess family resilience as their current status in resolving their most disruptive stressor. We fitted a multinomial logistic regression model and assessed the relative variable importance, with socio-economic characteristics, social assistance, and family organizational factors as groups of explanatory variables. Less than half of the families (46.67%) overcame their most significant stressor. Regression analysis shows that wealth index, cash assistance, and role in the family are the three most contributing variables. Qualitative results underscore the importance of economic resources or access to cash assistance during the Covid-19 pandemic. However, reliance on Emok Bank or other informal lenders can create new stressors due to their high-interest rates. This option is common among garment workers, who usually cannot access the government’s assistance as many are migrants. The study emphasizes the need to strengthen formal social protection systems, especially for vulnerable populations like garment workers, to protect them from future crises.</div></details>
 <details><summary class="pill">BibTeX</summary><pre class="fold">@article{baskoro2024understanding,
   author = {Baskoro, Andhika Ajie and Prasetyoputra, Puguh and Katherina, Luh Kitty and Prasojo, Ari Purwanto Sarwo and Pitaloka, Ardanareswari Ayu},
@@ -733,13 +742,13 @@ window.Quarto = {
 </div>
 </article>
 
-<article class="article-item" data-index="8" data-categories="Sm91cm5hbCUyMEFydGljbGUlMkNGYW1pbHklMjAlMjYlMjBHZW5kZXI=">
+<article class="article-item" data-type="Journal Article" data-topics="Gender &amp; Civil Society" data-index="8" data-categories="Sm91cm5hbCUyMEFydGljbGUlMkNHZW5kZXIlMjAlMjYlMjBDaXZpbCUyMFNvY2lldHk=">
 <div class="year listing-year">2023</div>
 <div>
 <h3 class="listing-title anchored">“Dia Dikader”: Women’s NGOs roles, networks, and the agency of women’s legislative candidates in West Sumatra</h3>
 <p class="listing-authors">Kurniawati Hastuti Dewi, Ade Latifa, Nur Iman Subono, Wahyu Prasetyawan, <strong>Ari Purwanto Sarwo Prasojo</strong></p>
 <p class="venue listing-venue">Asian Journal of Women’s Studies, 29(4), 506-530</p>
-<div class="article-tags listing-categories"><span class="badge-pill">Journal Article</span><span class="badge-pill">Family &amp; Gender</span></div>
+<div class="article-tags listing-categories"><span class="badge-pill">Journal Article</span><span class="badge-pill">Gender &amp; Civil Society</span></div>
 <div class="article-actions">
 <a class="pill" href="https://doi.org/10.1080/12259276.2023.2285395">DOI</a>
 
@@ -757,13 +766,13 @@ window.Quarto = {
 </div>
 </article>
 
-<article class="article-item" data-index="9" data-categories="Sm91cm5hbCUyMEFydGljbGUlMkNQb3B1bGF0aW9uJTIwJTI2JTIwSGVhbHRo">
+<article class="article-item" data-type="Journal Article" data-topics="Population Health &amp; Mortality|Methods &amp; Population Data" data-index="9" data-categories="Sm91cm5hbCUyMEFydGljbGUlMkNQb3B1bGF0aW9uJTIwSGVhbHRoJTIwJTI2JTIwTW9ydGFsaXR5JTJDTWV0aG9kcyUyMCUyNiUyMFBvcHVsYXRpb24lMjBEYXRh">
 <div class="year listing-year">2023</div>
 <div>
 <h3 class="listing-title anchored">Bayesian Mixture Statistical Modeling Perspective in the Series of Diabetes Mellitus Disaster Mitigation in Malang Regions</h3>
 <p class="listing-authors">Ani Budi Astuti, Nur Iriawan, Suci Astutik, Viera Wardhani, <strong>Ari Purwanto Sarwo Prasojo</strong>, Tiza Ayu Virania</p>
 <p class="venue listing-venue">Science and Technology Indonesia, 8(1), 71-83</p>
-<div class="article-tags listing-categories"><span class="badge-pill">Journal Article</span><span class="badge-pill">Population &amp; Health</span></div>
+<div class="article-tags listing-categories"><span class="badge-pill">Journal Article</span><span class="badge-pill">Population Health &amp; Mortality</span><span class="badge-pill">Methods &amp; Population Data</span></div>
 <div class="article-actions">
 <a class="pill" href="https://doi.org/10.26554/sti.2023.8.1.71-83">DOI</a>
 <a class="pill" href="https://sciencetechindonesia.com/index.php/jsti/article/view/663">URL</a>
@@ -783,15 +792,17 @@ window.Quarto = {
 </div>
 </article>
 
-<article class="article-item" data-index="10" data-categories="Sm91cm5hbCUyMEFydGljbGUlMkNTb2NpYWwlMjBEYXRhJTIwU2NpZW5jZQ==">
+<article class="article-item" data-type="Journal Article" data-topics="Demographic Change &amp; Inequality|Methods &amp; Population Data" data-index="10" data-categories="Sm91cm5hbCUyMEFydGljbGUlMkNEZW1vZ3JhcGhpYyUyMENoYW5nZSUyMCUyNiUyMEluZXF1YWxpdHklMkNNZXRob2RzJTIwJTI2JTIwUG9wdWxhdGlvbiUyMERhdGE=">
 <div class="year listing-year">2022</div>
 <div>
 <h3 class="listing-title anchored">Pandemi COVID-19 dan Turnover ke Pekerjaan Informal: Analisis Data Google Trends <span class="lang-note">[In Indonesian]</span></h3>
 <p class="listing-authors"><strong>Ari Purwanto Sarwo Prasojo</strong></p>
 <p class="venue listing-venue">Jurnal Aplikasi Statistika &amp; Komputasi Statistik, 14(2), 49-62</p>
-<div class="article-tags listing-categories"><span class="badge-pill">Journal Article</span><span class="badge-pill">Social Data Science</span></div>
+<div class="article-tags listing-categories"><span class="badge-pill">Journal Article</span><span class="badge-pill">Demographic Change &amp; Inequality</span><span class="badge-pill">Methods &amp; Population Data</span></div>
 <div class="article-actions">
 <a class="pill" href="https://doi.org/10.34123/jurnalasks.v14i2.360">DOI</a>
+
+<a class="pill" href="https://github.com/aripurwantosp/job-turnover-gtrends">Code</a>
 
 <details><summary class="pill">BibTeX</summary><pre class="fold">@article{prasojo2022pandemi,
   author = {Prasojo, Ari Purwanto Sarwo},
@@ -807,13 +818,13 @@ window.Quarto = {
 </div>
 </article>
 
-<article class="article-item" data-index="11" data-categories="UHJvY2VlZGluZ3MlMkNQb3B1bGF0aW9uJTIwJTI2JTIwSGVhbHRo">
+<article class="article-item" data-type="Proceedings" data-topics="Population Health &amp; Mortality" data-index="11" data-categories="UHJvY2VlZGluZ3MlMkNQb3B1bGF0aW9uJTIwSGVhbHRoJTIwJTI2JTIwTW9ydGFsaXR5">
 <div class="year listing-year">2022</div>
 <div>
 <h3 class="listing-title anchored">Socio-economic, demographic, and environmental determinants of under-five mortality in Indonesia: insights from a national survey</h3>
 <p class="listing-authors">P. Prasetyoputra, <strong>Ari Purwanto Sarwo Prasojo</strong>, M. Y. Sitohang, A. S. Rahadian, M. W. Ghani</p>
 <p class="venue listing-venue">IOP Conference Series: Earth and Environmental Science, 977(1), 012104</p>
-<div class="article-tags listing-categories"><span class="badge-pill">Proceedings</span><span class="badge-pill">Population &amp; Health</span></div>
+<div class="article-tags listing-categories"><span class="badge-pill">Proceedings</span><span class="badge-pill">Population Health &amp; Mortality</span></div>
 <div class="article-actions">
 <a class="pill" href="https://doi.org/10.1088/1755-1315/977/1/012104">DOI</a>
 
@@ -833,16 +844,17 @@ window.Quarto = {
 </div>
 </article>
 
-<article class="article-item" data-index="12" data-categories="Qm9vayUyMENoYXB0ZXIlMkNQb3B1bGF0aW9uJTIwJTI2JTIwRW52aXJvbm1lbnQ=">
+<article class="article-item" data-type="Book Chapter" data-topics="Vulnerability &amp; Disaster Resilience" data-index="12" data-categories="Qm9vayUyMENoYXB0ZXIlMkNWdWxuZXJhYmlsaXR5JTIwJTI2JTIwRGlzYXN0ZXIlMjBSZXNpbGllbmNl">
 <div class="year listing-year">2022</div>
 <div>
 <h3 class="listing-title anchored">Depicting Mangrove’s Potential as Blue Carbon Champion in Indonesia</h3>
 <p class="listing-authors">Syarifah Aini Dalimunthe, Intan Adhi Perdana Putri, <strong>Ari Purwanto Sarwo Prasojo</strong></p>
 <p class="venue listing-venue">Assessing, Mapping and Modelling of Mangrove Ecosystem Services in the Asia-Pacific Region, 167-181. Springer Nature Singapore</p>
-<div class="article-tags listing-categories"><span class="badge-pill">Book Chapter</span><span class="badge-pill">Population &amp; Environment</span></div>
+<div class="article-tags listing-categories"><span class="badge-pill">Book Chapter</span><span class="badge-pill">Vulnerability &amp; Disaster Resilience</span></div>
 <div class="article-actions">
 <a class="pill" href="https://doi.org/10.1007/978-981-19-2738-6_9">DOI</a>
 
+<a class="pill" href="https://github.com/aripurwantosp/blue-carbon">Code</a>
 <details><summary class="pill">Abstract</summary><div class="fold">In June 2019, during the UNFCCC meeting, Indonesia pledged to reduce carbon emissions by adopting “blue carbon.” The term refers to the role of the vegetated coastal ecosystem (mangroves, seagrass, brackish, and phytoplankton ecosystems) to mitigate anthropogenic CO2 emission. Indonesia has the most extensive coverage of mangroves in the world. Its mangrove forest contains 3.14 billion metric tons of carbon. However, continuing and alarming destruction has consequences in obstructing the current carbon emission reduction and climate change mitigation effort. News media articles on ecosystem services are considered critical information for public opinion building processes because media provides and creates images and supports the initiative. This chapter aims to seek the answer to the following research questions: how is blue carbon covered in Indonesia’s leading online media outlet and what does this coverage imply for the public opinion building process regarding the blue carbon initiative? In the past decade, news coverage on mangrove ecosystem services was successfully conveying tsunami risk reduction messages. This study will investigate online news media coverage to analyze mangrove’s existing media representation as a “blue carbon champion” using qualitative content analysis. Online media coverage in the Indonesian language was collected from June 2019 to February 2021 under the term “karbon biru” (English: blue carbon) and “blue carbon.” The sample consists of articles from national online media outlets which scraped from Google News. The result is likely to show how news coverage on “blue carbon” represents a potential risk for the societal acceptance of blue carbon initiatives. As society is increasingly reliant upon the media to inform them, public opinion building processes regarding mangroves’ potential for a “blue carbon champion” required a novel discourse. Heavy coverage on mangroves as a carbon sink and frequent scientific jargon usage associated with blue carbon need to be reshaped.</div></details>
 <details><summary class="pill">BibTeX</summary><pre class="fold">@incollection{dalimunthe2022depicting,
   author = {Dalimunthe, Syarifah Aini and Putri, Intan Adhi Perdana and Prasojo, Ari Purwanto Sarwo},
@@ -857,16 +869,18 @@ window.Quarto = {
 </div>
 </article>
 
-<article class="article-item" data-index="13" data-categories="VGhlc2lzJTJDUG9wdWxhdGlvbiUyMCUyNiUyMEhlYWx0aA==">
+<article class="article-item" data-type="Thesis" data-topics="Population Health &amp; Mortality" data-index="13" data-categories="VGhlc2lzJTJDUG9wdWxhdGlvbiUyMEhlYWx0aCUyMCUyNiUyME1vcnRhbGl0eQ==">
 <div class="year listing-year">2022</div>
 <div>
 <h3 class="listing-title anchored">Hubungan Antara Deprivasi Lingkungan Rumah Tangga dengan Kematian Bayi dan Anak di Indonesia: Bukti dari Model Logistik Multilevel Hazard Diskrit <span class="lang-note">[In Indonesian]</span></h3>
 <p class="listing-authors"><strong>Ari Purwanto Sarwo Prasojo</strong></p>
 <p class="venue listing-venue">Master’s thesis, Universitas Indonesia</p>
-<div class="article-tags listing-categories"><span class="badge-pill">Thesis</span><span class="badge-pill">Population &amp; Health</span></div>
+<div class="article-tags listing-categories"><span class="badge-pill">Thesis</span><span class="badge-pill">Population Health &amp; Mortality</span></div>
 <div class="article-actions">
 
 <a class="pill" href="https://psb.feb.ui.ac.id/index.php?p=show_detail&amp;id=80697&amp;keywords=#gsc.tab=0">URL</a>
+
+<a class="pill" href="https://github.com/aripurwantosp/tesis-dlrt-mortalitas">Code</a>
 
 <details><summary class="pill">BibTeX</summary><pre class="fold">@mastersthesis{prasojo2022hubungan,
   author = {Prasojo, Ari Purwanto Sarwo},
@@ -879,16 +893,17 @@ window.Quarto = {
 </div>
 </article>
 
-<article class="article-item" data-index="14" data-categories="UHJvY2VlZGluZ3MlMkNQb3B1bGF0aW9uJTIwJTI2JTIwRW52aXJvbm1lbnQ=">
+<article class="article-item" data-type="Proceedings" data-topics="Vulnerability &amp; Disaster Resilience" data-index="14" data-categories="UHJvY2VlZGluZ3MlMkNWdWxuZXJhYmlsaXR5JTIwJTI2JTIwRGlzYXN0ZXIlMjBSZXNpbGllbmNl">
 <div class="year listing-year">2021</div>
 <div>
 <h3 class="listing-title anchored">The impact of natural disasters in Indonesia: How does welfare accentuate and attenuate the loss of people?</h3>
 <p class="listing-authors"><strong>Ari Purwanto Sarwo Prasojo</strong>, G. A. K. Surtiari, P. Prasetyoputra</p>
 <p class="venue listing-venue">Journal of Physics: Conference Series, 1869(1), 012148</p>
-<div class="article-tags listing-categories"><span class="badge-pill">Proceedings</span><span class="badge-pill">Population &amp; Environment</span></div>
+<div class="article-tags listing-categories"><span class="badge-pill">Proceedings</span><span class="badge-pill">Vulnerability &amp; Disaster Resilience</span></div>
 <div class="article-actions">
 <a class="pill" href="https://doi.org/10.1088/1742-6596/1869/1/012148">DOI</a>
 
+<a class="pill" href="https://github.com/aripurwantosp/humlossesdeaths">Code</a>
 <details><summary class="pill">Abstract</summary><div class="fold">The increasing number of disasters in Indonesia exerts significant economic loss and human casualties, whereas Indonesia has focused on disaster risk reduction. Recent studies are lacking to explore how economic growth influences the impact of disasters. This paper aims to seek a deeper understanding of how welfare that represented by the human development index influences the impact of disaster on the people. We implement the concept of welfare and risk reduction as an approach to analyze disaster and welfare data with a focus on flood events in 2008-2018. We obtained the data from BNPB and Statistics Indonesia. We fitted a multivariable negative binomial regression with ‘human losses from deaths’ as the outcome and provincial Human Development Index (HDI) and provincial gross domestic product (GDP). The results suggest that Provincial HDI is negatively significant associated with human losses from deaths. However, GDP was also found to be positively significant associated, albeit less strongly, with human losses from deaths. These associations bring about potentially significant policy implications.</div></details>
 <details><summary class="pill">BibTeX</summary><pre class="fold">@inproceedings{prasojo2021impact,
   author = {Prasojo, Ari Purwanto Sarwo and Surtiari, G. A. K. and Prasetyoputra, P.},
@@ -905,16 +920,18 @@ window.Quarto = {
 </div>
 </article>
 
-<article class="article-item" data-index="15" data-categories="UHJvY2VlZGluZ3MlMkNQb3B1bGF0aW9uJTIwRGF0YSUyMFNjaWVuY2U=">
+<article class="article-item" data-type="Proceedings" data-topics="Methods &amp; Population Data" data-index="15" data-categories="UHJvY2VlZGluZ3MlMkNNZXRob2RzJTIwJTI2JTIwUG9wdWxhdGlvbiUyMERhdGE=">
 <div class="year listing-year">2021</div>
 <div>
 <h3 class="listing-title anchored">Agent-Based Modelling pada Studi Kependudukan: Potensi dan Tantangan <span class="lang-note">[In Indonesian]</span></h3>
 <p class="listing-authors">Tiodora Hadumaon Siagian, <strong>Ari Purwanto Sarwo Prasojo</strong></p>
 <p class="venue listing-venue">Seminar Nasional Official Statistics, 2020(1), 1032-1040</p>
-<div class="article-tags listing-categories"><span class="badge-pill">Proceedings</span><span class="badge-pill">Population Data Science</span></div>
+<div class="article-tags listing-categories"><span class="badge-pill">Proceedings</span><span class="badge-pill">Methods &amp; Population Data</span></div>
 <div class="article-actions">
 <a class="pill" href="https://doi.org/10.34123/semnasoffstat.v2020i1.591">DOI</a>
 <a class="pill" href="https://prosiding.stis.ac.id/index.php/semnasoffstat/article/view/591">URL</a>
+
+<a class="pill" href="https://github.com/aripurwantosp/abmcovid-19seir">Code</a>
 
 <details><summary class="pill">BibTeX</summary><pre class="fold">@inproceedings{siagian2021agent,
   author = {Siagian, Tiodora Hadumaon and Prasojo, Ari Purwanto Sarwo},
@@ -931,13 +948,13 @@ window.Quarto = {
 </div>
 </article>
 
-<article class="article-item" data-index="16" data-categories="Sm91cm5hbCUyMEFydGljbGUlMkNTb2NpYWwlMjBEZW1vZ3JhcGh5">
+<article class="article-item" data-type="Journal Article" data-topics="Demographic Change &amp; Inequality" data-index="16" data-categories="Sm91cm5hbCUyMEFydGljbGUlMkNEZW1vZ3JhcGhpYyUyMENoYW5nZSUyMCUyNiUyMEluZXF1YWxpdHk=">
 <div class="year listing-year">2020</div>
 <div>
 <h3 class="listing-title anchored">Memahami Kualitas Sumber Daya Manusia Orang Asli Papua (OAP) Berdasarkan Pendekatan People-Centered: Studi di Kabupaten Tambrauw dan Sorong <span class="lang-note">[In Indonesian]</span></h3>
 <p class="listing-authors">Gusti Ayu Ketut Surtiari, Haning Romdiati, Luh Kitty Katherina, Dwiyanti Kusumaningrum, <strong>Ari Purwanto Sarwo Prasojo</strong></p>
 <p class="venue listing-venue">Masyarakat Indonesia, 46(1), 1-14</p>
-<div class="article-tags listing-categories"><span class="badge-pill">Journal Article</span><span class="badge-pill">Social Demography</span></div>
+<div class="article-tags listing-categories"><span class="badge-pill">Journal Article</span><span class="badge-pill">Demographic Change &amp; Inequality</span></div>
 <div class="article-actions">
 
 <a class="pill" href="https://jmi.ipsk.lipi.go.id/index.php/jmiipsk/article/view/870/574">URL</a>
@@ -955,13 +972,13 @@ window.Quarto = {
 </div>
 </article>
 
-<article class="article-item" data-index="17" data-categories="Sm91cm5hbCUyMEFydGljbGUlMkNTb2NpYWwlMjBEZW1vZ3JhcGh5">
+<article class="article-item" data-type="Journal Article" data-topics="Demographic Change &amp; Inequality" data-index="17" data-categories="Sm91cm5hbCUyMEFydGljbGUlMkNEZW1vZ3JhcGhpYyUyMENoYW5nZSUyMCUyNiUyMEluZXF1YWxpdHk=">
 <div class="year listing-year">2020</div>
 <div>
 <h3 class="listing-title anchored">Potensi Pola Aliran Mudik pada Masa Pandemi COVID-19 <span class="lang-note">[In Indonesian]</span></h3>
 <p class="listing-authors"><strong>Ari Purwanto Sarwo Prasojo</strong>, Yulinda Nurul Aini, Dwiyanti Kusumaningrum</p>
 <p class="venue listing-venue">Jurnal Kependudukan Indonesia, Edisi Khusus, 21-26</p>
-<div class="article-tags listing-categories"><span class="badge-pill">Journal Article</span><span class="badge-pill">Social Demography</span></div>
+<div class="article-tags listing-categories"><span class="badge-pill">Journal Article</span><span class="badge-pill">Demographic Change &amp; Inequality</span></div>
 <div class="article-actions">
 
 <details><summary class="pill">BibTeX</summary><pre class="fold">@article{prasojo2020potensi,
@@ -975,13 +992,13 @@ window.Quarto = {
 </div>
 </article>
 
-<article class="article-item" data-index="18" data-categories="Qm9vayUyMENoYXB0ZXIlMkNTb2NpYWwlMjBEYXRhJTIwU2NpZW5jZQ==">
+<article class="article-item" data-type="Book Chapter" data-topics="Methods &amp; Population Data" data-index="18" data-categories="Qm9vayUyMENoYXB0ZXIlMkNNZXRob2RzJTIwJTI2JTIwUG9wdWxhdGlvbiUyMERhdGE=">
 <div class="year listing-year">2020</div>
 <div>
 <h3 class="listing-title anchored">Trajektori Pencarian Informasi Warga DKI Jakarta pada Sebelum dan Empat Periode PSBB Menggunakan Google Trends <span class="lang-note">[In Indonesian]</span></h3>
 <p class="listing-authors"><strong>Ari Purwanto Sarwo Prasojo</strong>, Dwiyanti Kusumaningrum, Syarifah Aini Dalimunthe</p>
 <p class="venue listing-venue">Lesson Learned: Riset Sosial Budaya dalam Pengendalian COVID-19, 141-174. Yayasan Pustaka Obor Indonesia</p>
-<div class="article-tags listing-categories"><span class="badge-pill">Book Chapter</span><span class="badge-pill">Social Data Science</span></div>
+<div class="article-tags listing-categories"><span class="badge-pill">Book Chapter</span><span class="badge-pill">Methods &amp; Population Data</span></div>
 <div class="article-actions">
 
 <details><summary class="pill">BibTeX</summary><pre class="fold">@incollection{prasojo2020trajektori,
@@ -996,13 +1013,13 @@ window.Quarto = {
 </div>
 </article>
 
-<article class="article-item" data-index="19" data-categories="UHJvY2VlZGluZ3MlMkNTb2NpYWwlMjBEZW1vZ3JhcGh5">
+<article class="article-item" data-type="Proceedings" data-topics="Methods &amp; Population Data" data-index="19" data-categories="UHJvY2VlZGluZ3MlMkNNZXRob2RzJTIwJTI2JTIwUG9wdWxhdGlvbiUyMERhdGE=">
 <div class="year listing-year">2020</div>
 <div>
 <h3 class="listing-title anchored">Analisis Karakteristik Potensi Desa dengan Menggunakan Analisis Biplot: Studi Kasus di Desa Bendosari, Kecamatan Pujon, Kabupaten Malang <span class="lang-note">[In Indonesian]</span></h3>
 <p class="listing-authors">Sonny Bangkit Wijaya, <strong>Ari Purwanto Sarwo Prasojo</strong></p>
 <p class="venue listing-venue">Seminar Nasional Official Statistics, 2019(1), 407-415</p>
-<div class="article-tags listing-categories"><span class="badge-pill">Proceedings</span><span class="badge-pill">Social Demography</span></div>
+<div class="article-tags listing-categories"><span class="badge-pill">Proceedings</span><span class="badge-pill">Methods &amp; Population Data</span></div>
 <div class="article-actions">
 <a class="pill" href="https://doi.org/10.34123/semnasoffstat.v2019i1.196">DOI</a>
 <a class="pill" href="https://prosiding.stis.ac.id/index.php/semnasoffstat/article/view/196">URL</a>
@@ -1022,13 +1039,13 @@ window.Quarto = {
 </div>
 </article>
 
-<article class="article-item" data-index="20" data-categories="UHJvY2VlZGluZ3MlMkNQb3B1bGF0aW9uJTIwJTI2JTIwRW52aXJvbm1lbnQ=">
+<article class="article-item" data-type="Proceedings" data-topics="Vulnerability &amp; Disaster Resilience" data-index="20" data-categories="UHJvY2VlZGluZ3MlMkNWdWxuZXJhYmlsaXR5JTIwJTI2JTIwRGlzYXN0ZXIlMjBSZXNpbGllbmNl">
 <div class="year listing-year">2019</div>
 <div>
 <h3 class="listing-title anchored">The Right to Live Dangerously: Public Perceptions of Extreme Water Events in Urban Areas</h3>
 <p class="listing-authors">Intan Adhi Perdana Putri, Syarifah Aini Dalimunthe, <strong>Ari Purwanto Sarwo Prasojo</strong></p>
 <p class="venue listing-venue">Proceedings of the 2nd International Conference on Strategic and Global Studies (ICSGS 2018), 29-36</p>
-<div class="article-tags listing-categories"><span class="badge-pill">Proceedings</span><span class="badge-pill">Population &amp; Environment</span></div>
+<div class="article-tags listing-categories"><span class="badge-pill">Proceedings</span><span class="badge-pill">Vulnerability &amp; Disaster Resilience</span></div>
 <div class="article-actions">
 <a class="pill" href="https://doi.org/10.2991/icsgs-18.2019.5">DOI</a>
 
@@ -1045,16 +1062,17 @@ window.Quarto = {
 </div>
 </article>
 
-<article class="article-item" data-index="21" data-categories="UHJvY2VlZGluZ3MlMkNQb3B1bGF0aW9uJTIwRGF0YSUyMFNjaWVuY2U=">
+<article class="article-item" data-type="Proceedings" data-topics="Methods &amp; Population Data" data-index="21" data-categories="UHJvY2VlZGluZ3MlMkNNZXRob2RzJTIwJTI2JTIwUG9wdWxhdGlvbiUyMERhdGE=">
 <div class="year listing-year">2019</div>
 <div>
 <h3 class="listing-title anchored">PSO-KS Algorithm for Fitting Lognormal Distribution: Simulation and Empirical Implementation to Women’s Age at First Marriage Data</h3>
 <p class="listing-authors"><strong>Ari Purwanto Sarwo Prasojo</strong>, Puguh Prasetyoputra</p>
 <p class="venue listing-venue">IOP Conference Series: Materials Science and Engineering, 546(5), 052052</p>
-<div class="article-tags listing-categories"><span class="badge-pill">Proceedings</span><span class="badge-pill">Population Data Science</span></div>
+<div class="article-tags listing-categories"><span class="badge-pill">Proceedings</span><span class="badge-pill">Methods &amp; Population Data</span></div>
 <div class="article-actions">
 <a class="pill" href="https://doi.org/10.1088/1757-899x/546/5/052052">DOI</a>
 
+<a class="pill" href="https://github.com/aripurwantosp/psoks_fit_lognormal_wafm">Code</a>
 <details><summary class="pill">Abstract</summary><div class="fold">Lognormal distribution plays an essential role in the distribution modeling of right-skewed data in many areas. In social sciences, for instance, it can be used to model women’s age at first marriage pattern, a key indicator in studying fertility patterns. Distribution fitting is a fundamental and essential stage of data modeling before doing advancing the analysis. Kolmogorov-Smirnov (KS) distance is applicable as maximum goodness-of-fit (GOF) estimators for distribution parameters. Minimizing KS distance is optimization problem. Particle swarm optimization (PSO) algorithm is a general optimizer that can handle various optimization problems. This study assesses the characteristics of minimum KS distance estimator for lognormal distribution parameters. KS distance estimators were obtained via optimization using the PSO algorithm, so the combination of these is called the PSO-KS algorithm. We conducted a simulation to assess the performance of PSO-KS, Maximum Likelihood (MLE), Method of Moment (MME). The bias and mean square error (MSE) of point estimators were used in simulation to assess the characteristics of estimators. Meanwhile, MSE of distribution fitting, KS distance, and log-likelihood value were used to evaluate the GOF characteristics. Moreover, we demonstrated the performance of the algorithm by implementing it to women’s age at first marriage data in Indonesia. The results show that based on the bias and MSE properties, the PSO-KS point estimators yield similar characteristics with MLE, but better than MME. From the GOF perspective, PSO-KS outperforms in MSE of distribution fitting and KS distance, but not in log-likelihood value. We also observed these patterns in the women’s age at first marriage data. The contributions of this study are two-fold, first to assess the PSO-KS algorithm in the lognormal distribution case. Second, it implements the algorithm on women’s age at first marriage data, which has broad social, economic, and public health implications.</div></details>
 <details><summary class="pill">BibTeX</summary><pre class="fold">@inproceedings{prasojo2019pso,
   author = {Prasojo, Ari Purwanto Sarwo and Prasetyoputra, Puguh},
@@ -1071,13 +1089,13 @@ window.Quarto = {
 </div>
 </article>
 
-<article class="article-item" data-index="22" data-categories="UHJvY2VlZGluZ3MlMkNQb3B1bGF0aW9uJTIwJTI2JTIwRW52aXJvbm1lbnQ=">
+<article class="article-item" data-type="Proceedings" data-topics="Vulnerability &amp; Disaster Resilience" data-index="22" data-categories="UHJvY2VlZGluZ3MlMkNWdWxuZXJhYmlsaXR5JTIwJTI2JTIwRGlzYXN0ZXIlMjBSZXNpbGllbmNl">
 <div class="year listing-year">2019</div>
 <div>
 <h3 class="listing-title anchored">Community Resilience in Dealing with Flood and Haze in Jambi Province, Indonesia</h3>
 <p class="listing-authors">Ali Abdurrahim, Deny Hidayati, Intan Adhi Perdana Putri, <strong>Ari Purwanto Sarwo Prasojo</strong>, Herry Yogaswara</p>
 <p class="venue listing-venue">The 6th Annual Scientific Meeting on Disaster Research 2019: International Conference on Disaster Management Proceeding Book, 1, 147-159</p>
-<div class="article-tags listing-categories"><span class="badge-pill">Proceedings</span><span class="badge-pill">Population &amp; Environment</span></div>
+<div class="article-tags listing-categories"><span class="badge-pill">Proceedings</span><span class="badge-pill">Vulnerability &amp; Disaster Resilience</span></div>
 <div class="article-actions">
 
 <details><summary class="pill">Abstract</summary><div class="fold">Floods and haze are the two dominant types of disasters that often occur in Jambi Province, Indonesia. Rural communities exposed directly to the two disasters have made every effort to deal with these calamities. This paper aims to analyze the resilience of communities in rural areas of Jambi Province in the face of floods and haze caused by land and forest fires. It is based on the research that had been conducted over four years (2015-2018) with qualitative methods FGD, in-depth interviews, and field observation activities and quantitative methods (survey questionnaires for 200 households in 2016). This research showed levels of community resilience varied according to disaster types. For floods with slow onset characteristics, rural communities have adequate capacity to deal with this disaster with the resilience level at the stage of adaptation. However, for haze caused by forest fires, the level of resilience that can be achieved by the community is quite low. Based on these lessons learned together with the modification of relevant theories and frameworks, researchers offer a model of community resilience to disasters that can be used by various parties to analyze community resilience and alternative solutions that can be taken, particularly the provision of policy/program support.</div></details>
@@ -1094,13 +1112,13 @@ window.Quarto = {
 </div>
 </article>
 
-<article class="article-item" data-index="23" data-categories="UHJvY2VlZGluZ3MlMkNQb3B1bGF0aW9uJTIwJTI2JTIwRW52aXJvbm1lbnQ=">
+<article class="article-item" data-type="Proceedings" data-topics="Vulnerability &amp; Disaster Resilience" data-index="23" data-categories="UHJvY2VlZGluZ3MlMkNWdWxuZXJhYmlsaXR5JTIwJTI2JTIwRGlzYXN0ZXIlMjBSZXNpbGllbmNl">
 <div class="year listing-year">2019</div>
 <div>
 <h3 class="listing-title anchored">An Augmented Building Urban Community Resilience to Floods Through Social Learning: Case Studies of Surabaya and Medan Cities</h3>
 <p class="listing-authors">Gusti Surtiari, Luh Katherina, Lengga Pradipta, Dwiyanti Kusumaningrum, <strong>Ari Purwanto Sarwo Prasojo</strong>, Puji Hastuti</p>
 <p class="venue listing-venue">The 6th Annual Scientific Meeting on Disaster Research 2019: International Conference on Disaster Management Proceeding Book, 1, 206-221</p>
-<div class="article-tags listing-categories"><span class="badge-pill">Proceedings</span><span class="badge-pill">Population &amp; Environment</span></div>
+<div class="article-tags listing-categories"><span class="badge-pill">Proceedings</span><span class="badge-pill">Vulnerability &amp; Disaster Resilience</span></div>
 <div class="article-actions">
 
 <details><summary class="pill">Abstract</summary><div class="fold">Building community resilience is gaining its importance due to the increasing uncertainty of magnitude and impact of floods. Studies of community resilience have been conducted over decades, but the gap is remaining persist particularly to link the complexity of the two concepts of community and resilience which working across scales. Studies find that social learning is an important aspect for community resilience to bridge those concepts. The question is how does community learn to be resilience and to what extent social learning occurs across scales. This paper aims at exploring the social learning at the vulnerable community by considering resources, actions and disaster risk governance. Vulnerable communities in Surabaya and Medan are selected as case studies and the analysis is based on field-studies in 2015-2018. The results show that social learning in two case studies is diverse referring to the risk perception and to formal flood protection and flood risk governance. A better preparedness is found in the community that have no access to formal flood protection while less preparedness found in the community that perceived that preparedness is the responsibility of government. To conclude, we recommend the need to consider multilevel learning process in order to optimize building resilience.</div></details>
@@ -1130,50 +1148,15 @@ window.Quarto = {
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
     if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
-      const toggle = window.document.createElement('button');
-      toggle.type = "button";
-      toggle.setAttribute("role", "switch");
-      toggle.setAttribute("aria-checked", "false");
-      toggle.classList.add('top-right');
-      toggle.classList.add('quarto-color-scheme-toggle');
-      toggle.setAttribute("aria-label", "Toggle dark mode");
-      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
       const i = window.document.createElement("i");
       i.classList.add('bi');
-      toggle.appendChild(i);
-      // Put the toggle in a landmark of its own, so that landmark navigation
-      // can reach it.
-      //
-      // The container is always a fresh direct child of body, and the toggle is
-      // never moved into page furniture that the theme or the author controls.
-      // The toggle is positioned against the page, so any ancestor that
-      // establishes a containing block captures it: a positioned element or a
-      // grid for position: absolute, and transform, filter, will-change or
-      // contain for position: fixed. A direct child of body has none of these
-      // to inherit, and the shift when one appears is silent and visual.
-      //
-      // ARIA says a document should have at most one banner, and axe reports a
-      // duplicate whether or not the banners carry distinct labels. So use a
-      // header when the page has no banner yet, and a named region otherwise.
-      //
-      // A header is a banner wherever it sits, unless it is inside sectioning
-      // content, so this cannot just look at the children of body: a custom
-      // page layout wraps the title block header in a plain div. An explicit
-      // role="banner" always counts.
-      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
-      const hasBanner = Array.from(
-        window.document.querySelectorAll('header:not([role]), [role="banner"]')
-      ).some(function(el) {
-        return el.hasAttribute("role") || el.closest(sectioning) === null;
-      });
-      const container = window.document.createElement(hasBanner ? "div" : "header");
-      if (hasBanner) {
-        container.setAttribute("role", "region");
-        container.setAttribute("aria-label", "Toggle dark mode");
-      }
-      container.classList.add('quarto-color-scheme-toggle-container');
-      container.appendChild(toggle);
-      window.document.body.appendChild(container);
+      a.appendChild(i);
+      window.document.body.appendChild(a);
     }
     setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
@@ -1248,30 +1231,11 @@ window.Quarto = {
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp("https:\/\/aripurwantosp\.github\.io");
-      const newWindowLabel = "(opens in a new tab)";
-      const newWindowNoteId = "quarto-ext-newwindow-label";
-      // Links reference one hidden label through aria-describedby, so the
-      // announcement never changes their accessible name.
-      var describeNewWindow = (link) => {
-        if (!window.document.getElementById(newWindowNoteId)) {
-          var newWindowNote = window.document.createElement("span");
-          newWindowNote.id = newWindowNoteId;
-          newWindowNote.hidden = true;
-          newWindowNote.textContent = newWindowLabel;
-          window.document.body.appendChild(newWindowNote);
-        }
-        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
-        if (!describedBy.includes(newWindowNoteId)) {
-          describedBy.push(newWindowNoteId);
-          link.setAttribute("aria-describedby", describedBy.join(" "));
-        }
-      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-      window.quartoDecorateExternalLinks = function (root) {
-     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -1285,70 +1249,8 @@ window.Quarto = {
             if (link.getAttribute("rel") === null) {
               link.setAttribute("rel", "noopener");
             }
-            describeNewWindow(link);
-          if (!link.classList.contains('no-external-icon')) {
-          }
         }
       }
-      };
-      window.quartoDecorateExternalLinks(window.document);
-    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
-    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
-    const hideOnEscAndFocusOut = {
-      name: 'hideOnEscAndFocusOut',
-      defaultValue: true,
-      fn(instance) {
-        const dismiss = () => {
-          // A show scheduled by the trigger delay would otherwise reopen it
-          instance.clearDelayTimeouts();
-          instance.hide();
-        };
-        const onKeyDown = (event) => {
-          if (event.key !== 'Escape') {
-            return;
-          }
-          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
-          // except an open reveal.js slide menu, which Esc should close too.
-          // The menu handles keys only when its keyboard option is on.
-          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
-            window.Reveal.getConfig().menu?.keyboard !== false;
-          if (!menuHandlesEsc) {
-            event.stopPropagation();
-          }
-          if (instance.popper.contains(window.document.activeElement)) {
-            // Disabled while refocusing so the focus trigger does not reopen it
-            instance.disable();
-            instance.reference.focus();
-            instance.enable();
-          }
-          dismiss();
-        };
-        const onFocusOut = (event) => {
-          const target = event.relatedTarget;
-          if (target && !instance.reference.contains(target) &&
-              !instance.popper.contains(target)) {
-            dismiss();
-          }
-        };
-        // On the trigger too: a click trigger (code-annotations: select) has no
-        // blur handling. Attached for the instance's lifetime so leaving the
-        // trigger also cancels a show still pending on the trigger delay.
-        instance.reference.addEventListener('focusout', onFocusOut);
-        return {
-          onShow() {
-            window.document.addEventListener('keydown', onKeyDown, true);
-            instance.popper.addEventListener('focusout', onFocusOut);
-          },
-          onHide() {
-            window.document.removeEventListener('keydown', onKeyDown, true);
-            instance.popper.removeEventListener('focusout', onFocusOut);
-          },
-          onDestroy() {
-            instance.reference.removeEventListener('focusout', onFocusOut);
-          },
-        };
-      },
-    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -1362,7 +1264,6 @@ window.Quarto = {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
-        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1525,54 +1426,44 @@ window.Quarto = {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          // Each band is positioned against its own containing block, which is
-          // not the offsetParent of the lines, so place it from client rects.
-          const placeBand = (band, firstEl, lastEl, codeBlock) => {
-            const container = band.offsetParent;
-            if (container === null) {
-              return;
-            }
-            const containerRect = container.getBoundingClientRect();
-            // Reveal.js scales slides with a transform, so convert client
-            // pixels back to the CSS pixels of the container.
-            const scale = containerRect.height / container.offsetHeight || 1;
-            const firstRect = firstEl.getBoundingClientRect();
-            const lastRect = lastEl.getBoundingClientRect();
-            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
-            const height = (lastRect.bottom - firstRect.top) / scale;
-            band.style.top = top - 2 + "px";
-            band.style.height = height + 4 + "px";
-            if (codeBlock) {
-              // Without the copy button wrapper, the containing block is wider
-              // than the code block, so span the code block explicitly.
-              const blockRect = codeBlock.getBoundingClientRect();
-              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
-              band.style.width = blockRect.width / scale + "px";
-            }
-          };
+          let top = null;
+          let height = null;
+          let parent = null;
           if (lineIds.length > 0) {
-            const el = window.document.getElementById(lineIds[0]);
-            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-            const parent = el.parentElement.parentElement;
-            // cook up a div (if necessary) and position it
-            let div = window.document.getElementById("code-annotation-line-highlight");
-            if (div === null) {
-              div = window.document.createElement("div");
-              div.setAttribute("id", "code-annotation-line-highlight");
-              div.style.position = 'absolute';
-              parent.appendChild(div);
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
             }
-            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
-            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-            if (gutterDiv === null) {
-              gutterDiv = window.document.createElement("div");
-              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-              gutterDiv.style.position = 'absolute';
-              const codeCell = window.document.getElementById(targetCell);
-              const gutter = codeCell.querySelector('.code-annotation-gutter');
-              gutter.appendChild(gutterDiv);
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
             }
-            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1671,14 +1562,11 @@ window.Quarto = {
     }
   });
   </script>
-  <script type="application/javascript">
-  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
-  </script>
 </div> <!-- /content -->
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© 2026 Ari Purwanto Sarwo Prasojo</p>
+<p>© 2027 Ari Purwanto Sarwo Prasojo</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
@@ -1699,6 +1587,7 @@ window.Quarto = {
     </div>
   </div>
 </footer>
+<script src="../assets/category-filter.js"></script>
 
 
 
