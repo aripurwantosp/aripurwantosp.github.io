@@ -1,7 +1,8 @@
 # Database proyek riset (sumber: CV 28 Oktober 2026). Panduan: README.md bagian E.
 # Urutan tampil mengikuti urutan berkas ini: taruh proyek TERBARU PALING ATAS.
 # status: ongoing | completed
-# Opsional: original-title, programme, funding, partners, tasks, summary, outputs, categories
+# categories: [topik utama, topik kedua (opsional)]. Daftar topik: README.md bagian Topik.
+# Opsional: original-title, programme, funding, partners, tasks, summary, outputs
 
 - title: "Grassroots Women’s Leadership for Food Security and Women’s Empowerment in Eastern Indonesia"
   original-title: "Kepemimpinan Perempuan Akar Rumput untuk Mewujudkan Ketahanan Pangan dan Mendorong Pemberdayaan Perempuan di Indonesia Timur"
@@ -10,7 +11,7 @@
   role: "Member"
   programme: "Research and Innovation for Advanced Indonesia (Riset dan Inovasi untuk Indonesia Maju)"
   funding: "LPDP"
-  categories: [Family & Gender]
+  categories: [Gender & Civil Society]
 
 - title: "RUPA Future Society: A Space for Testing Alternative Ideas"
   original-title: "Ruang Uji Pemikiran Alternatif (RUPA) Future Society"
@@ -19,7 +20,7 @@
   role: "Member"
   programme: "Strategic Innovation Research Program (Program Riset Inovasi Strategis)"
   funding: "LPDP"
-  categories: [Social Research]
+  categories: [Demographic Change & Inequality]
 
 - title: "Ecosystem-based Adaptation (EbA) Strategies through Multi-Criteria Analysis (MCA) for Coastal Resilience: A Living Lab Study in Bali and Ambon"
   original-title: "Analisis Strategi Adaptasi Berbasis Ekosistem (EBA) melalui Multi-Criteria Analysis (MCA) untuk Penguatan Resiliensi Pesisir: Studi Living Lab di Bali dan Kota Ambon"
@@ -27,7 +28,7 @@
   status: completed
   role: "Member"
   funding: "Research Organization for Social Sciences and Humanities, BRIN"
-  categories: [Population & Environment]
+  categories: [Vulnerability & Disaster Resilience]
 
 - title: "Coastal Populations and the Climate Crisis: Co-Creating Resilience Strategies for Sustainable Coastal Management in Bali and Ambon"
   original-title: "Penduduk Pesisir dan Krisis Iklim: Co-Creation Strategi Resiliensi Dalam Pengelolaan Wilayah Pesisir Berkelanjutan di Bali dan Ambon"
@@ -35,7 +36,7 @@
   status: completed
   role: "Member"
   funding: "Research Organization for Social Sciences and Humanities, BRIN; SATREPS BRICC Project / JICA"
-  categories: [Population & Environment]
+  categories: [Vulnerability & Disaster Resilience]
 
 - title: "Generation Z in Indonesia: Readiness, Participation, and Disparities in National and Regional Labour Markets"
   original-title: "Generasi Z di Indonesia: Memotret Kesiapan, Partisipasi, dan Disparitas di Pasar Kerja Nasional dan Regional"
@@ -43,7 +44,7 @@
   status: completed
   role: "Coordinator"
   funding: "Research Organization for Social Sciences and Humanities, BRIN"
-  categories: [Labour]
+  categories: [Demographic Change & Inequality]
   outputs:
     - type: "Preprint"
       title: "Structural Factors Associated with NEET Among Generation Z: Multilevel Evidence from Indonesia on Digital Connectivity, Educational Provision, and Labor Markets"
@@ -55,7 +56,7 @@
   status: completed
   role: "Member"
   funding: "Research Organization for Social Sciences and Humanities, BRIN; SATREPS BRICC Project / JICA"
-  categories: [Population & Environment]
+  categories: [Vulnerability & Disaster Resilience]
   outputs:
     - type: "Article"
       title: "Making Virtual Reality (VR)/Augmented Reality (AR) Possible to Strengthen Disaster Risk Reduction among Communities at Risk of Tsunami"
@@ -69,7 +70,7 @@
   period: "2024"
   status: completed
   role: "Member"
-  categories: [Population & Environment]
+  categories: [Vulnerability & Disaster Resilience]
 
 - title: "Decent Work Survey in Indonesia’s Marine Capture Fisheries Sector"
   original-title: "Survei Kerja Layak pada Sektor Perikanan Tangkap Laut di Indonesia"
@@ -79,7 +80,7 @@
   funding: "International Labour Organization (ILO)"
   partners: "Research Center for Population, BRIN; ILO"
   tasks: "Developing the sampling frame, drawing the sample, supervising survey enumerators, and collecting qualitative data"
-  categories: [Labour]
+  categories: [Demographic Change & Inequality]
 
 - title: "Impact of the Government’s Mangrove Planting Programme on Ecosystem Recovery: Socio-Economic Aspects"
   original-title: "Kajian Dampak Pelaksanaan Kegiatan Prioritas/Bantuan Pemerintah Penanaman Mangrove terhadap Pemulihan/Rehabilitasi Ekosistem – Aspek Sosial Ekonomi"
@@ -87,7 +88,7 @@
   status: completed
   role: "Member"
   tasks: "Studying socio-economic aspects, developing socio-economic indicators and an assessment using the analytic hierarchy process (AHP), and writing up the results"
-  categories: [Population & Environment]
+  categories: [Vulnerability & Disaster Resilience]
 
 - title: "Political Participation and Violence against Women in Politics: A Follow-up Study of Women’s NGOs within the Gender-Equal Civil Society (MSSG) Framework"
   original-title: "Partisipasi Politik dan Kekerasan terhadap Perempuan Dalam Politik: Kajian Lanjutan Ornop Perempuan dalam Kerangka “Masyarakat Sipil Setara Gender (MSSG)”"
@@ -97,7 +98,7 @@
   funding: "Research Organization for Social Sciences and Humanities, BRIN"
   partners: "FISIP Universitas Indonesia; UIN Syarif Hidayatullah Jakarta"
   tasks: "Designing the online survey, processing and analysing data, and writing up the results"
-  categories: [Family & Gender]
+  categories: [Gender & Civil Society]
   outputs:
     - type: "Article"
       title: "“Dia Dikader”: Women’s NGOs roles, networks, and the agency of women’s legislative candidates in West Sumatra"
@@ -109,7 +110,7 @@
   role: "Member"
   funding: "Korea Institute for Health and Social Affairs (KIHASA)"
   tasks: "Calculating the specified indicators from nationally representative survey data"
-  categories: [Family & Gender]
+  categories: [Demographic Change & Inequality]
 
 - title: "Retention and Turnover of Migrant Care Workers in Long-term Care"
   period: "2022"
@@ -118,7 +119,7 @@
   funding: "IDE-JETRO"
   partners: "IDE-JETRO; Research Center for Population, BRIN"
   tasks: "Designing survey data collection and processing survey data"
-  categories: [Labour, Migration]
+  categories: [Demographic Change & Inequality]
 
 - title: "Family Resilience Indicators among Garment Industry Workers"
   original-title: "Indikator Ketahanan Keluarga Pada Pekerja Industri Garmen"
@@ -127,7 +128,7 @@
   role: "Member"
   funding: "Research Organization for Social Sciences and Humanities, BRIN"
   tasks: "Statistical modelling and analysis, and writing up the results"
-  categories: [Family & Gender, Labour]
+  categories: [Demographic Change & Inequality]
   outputs:
     - type: "Article"
       title: "Understanding the Resilience of Garment Workers’ Families Through a Mixed-Method Approach: Surviving the Economic Hardship During the Covid-19 Pandemic in Indonesia"
@@ -141,7 +142,7 @@
   funding: "Research Organization for Social Sciences and Humanities, BRIN"
   partners: "FISIP Universitas Indonesia; UIN Syarif Hidayatullah Jakarta"
   tasks: "Designing the online survey, processing and analysing data, and writing up the results"
-  categories: [Family & Gender]
+  categories: [Gender & Civil Society]
   outputs:
     - type: "Book"
       title: "Masyarakat Sipil Setara Gender: Meneropong Ornop Perempuan Indonesia Pasca-Reformasi"
@@ -154,7 +155,7 @@
   status: completed
   role: "Member"
   tasks: "Designing the online survey, processing and analysing data, and writing up the results"
-  categories: [Social Research]
+  categories: [Demographic Change & Inequality]
 
 - title: "Population Resilience to Environmental Change and Disasters"
   original-title: "Penelitian Resiliensi Penduduk Menghadapi Perubahan Lingkungan dan Bencana"
@@ -163,7 +164,7 @@
   role: "Member"
   funding: "Indonesian Institute of Sciences (LIPI)"
   tasks: "Desk study, qualitative data collection, analysis, and writing up the results"
-  categories: [Population & Environment]
+  categories: [Vulnerability & Disaster Resilience]
   outputs:
     - type: "Book"
       title: "Resiliensi Penduduk Menghadapi Perubahan Lingkungan yang Berdampak pada Bencana"
@@ -180,7 +181,7 @@
   role: "Member"
   funding: "Indonesian Institute of Sciences (LIPI)"
   tasks: "Desk study, qualitative data collection in Tambrauw and Sorong Regencies (West Papua), and processing 2010 Population Census and 2015 Intercensal Population Survey (SUPAS) data to calculate the number of Indigenous Papuans"
-  categories: [Social Demography]
+  categories: [Demographic Change & Inequality]
   outputs:
     - type: "Book"
       title: "Orang Asli Papua: Kondisi Sosial Demografi dan Perubahannya"
@@ -201,7 +202,7 @@
   status: completed
   role: "Field supervisor"
   tasks: "Developing the sampling frame, drawing the sample, and supervising survey enumerators"
-  categories: [Social Research]
+  categories: [Gender & Civil Society]
 
 - title: "Migration and Career Development of Indonesian Nurses"
   original-title: "Penelitian Migrasi dan Pengembangan Karir Perawat Indonesia"
@@ -210,4 +211,4 @@
   role: "Member"
   funding: "IDE-JETRO"
   tasks: "Survey enumeration and processing survey data"
-  categories: [Labour, Migration]
+  categories: [Demographic Change & Inequality]

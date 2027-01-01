@@ -289,6 +289,7 @@ Simpan sampul di `publications/covers/` (huruf kecil tanpa spasi, rasio 2:3, leb
 - title: "Judul Buku"
   authors: "<strong>Ari Purwanto Sarwo Prasojo</strong>, Nama Rekan"
   year: 2026
+  categories: [Book, Demographic Change & Inequality]   # Book, lalu topik
   date: "2026-08-17"               # opsional, posisi di Updates (boleh "2026-08")
   publisher: "Nama Penerbit"
   isbn: "978-..."                  # opsional
@@ -307,10 +308,24 @@ Bila `chapter` diisi, `authors` memuat penulis bab, bukan penulis buku.
 
 Tambahkan entri di **bagian paling atas** `publications/papers.yml`. Untuk tahun yang sama, urutan di berkas menentukan urutan tampil di halaman Publications. Contoh lengkap ada pada entri pertama berkas itu.
 
-- `categories`: jenis lebih dulu (Journal Article, Proceedings, Book Chapter, Working Paper, Policy Paper, Preprint, Thesis), lalu topik.
+- `categories`: jenis lebih dulu (Journal Article, Proceedings, Book Chapter, Working Paper, Policy Paper, Preprint, Thesis), lalu [topik](#topik). Contoh: `[Journal Article, Population Health & Mortality]`.
 - `doi`, `url`, `pdf`, `code`, `abstract`, dan `bibtex` opsional; tombolnya hanya muncul bila field diisi.
 - `date` opsional (`"2026-06-30"` atau `"2026-06"`): posisi di Updates, yang menampilkan bulan dan tahunnya.
 - `indonesian: true` menampilkan penanda [In Indonesian].
+
+### Topik
+
+Buku, papers, dan proyek riset memakai lima topik yang sama. Tulis persis seperti ini:
+
+| Topik | Untuk karya tentang |
+|---|---|
+| `Demographic Change & Inequality` | Perubahan penduduk, keluarga, kerja, migrasi, pendidikan, kesejahteraan |
+| `Population Health & Mortality` | Kesehatan penduduk dan kematian |
+| `Vulnerability & Disaster Resilience` | Kerentanan, bencana, pesisir, perubahan lingkungan |
+| `Methods & Population Data` | Metode statistik dan komputasi, data penduduk, jejak digital |
+| `Gender & Civil Society` | Politik perempuan dan organisasi masyarakat sipil |
+
+Satu karya boleh punya lebih dari satu topik. Tulis topik utama lebih dulu, dan usahakan paling banyak dua. Menu **Type** dan **Topic** di sisi kanan terisi otomatis dari `categories`. Urutan menunya diatur di `assets/category-filter.js`.
 
 ### D. Software
 
@@ -330,7 +345,7 @@ Tambahkan entri di **bagian paling atas** `research/projects.yml`. Urutan tampil
   partners: "..."                  # opsional
   tasks: "..."                     # opsional
   summary: "..."                   # opsional
-  categories: [Labour]
+  categories: [Demographic Change & Inequality]   # topik saja
   outputs:                         # opsional
     - type: "Article"
       title: "Judul luaran"

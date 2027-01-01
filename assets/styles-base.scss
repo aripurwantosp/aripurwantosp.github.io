@@ -102,6 +102,23 @@ div.quarto-about-solana h1.title { font-family: $headings-font-family; font-weig
 .quarto-listing-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 1.5rem; }
 .quarto-listing-cols-2 > * { grid-column: auto !important; }
 .quarto-listing-category .category { border-radius: 999px; }
+// Menu Type dan Topic (assets/category-filter.js). Panel .facet-panel hanya untuk ponsel.
+.facet-panel { display: none; }
+@media (max-width: 767.98px) {
+  .facet-panel { display: block; border: 1px solid $site-border; border-radius: 10px; margin: 1rem 0 0; }
+  .facet-panel > summary { padding: .65rem 1rem; font-weight: 600; cursor: pointer; }
+  .facet-panel > div { padding: .25rem .5rem 0; }
+  .facet-panel .facet h2 { padding-left: .6rem; }
+  .facet-panel .facet button { padding-block: .5rem; font-size: .92rem; }
+}
+.facet { margin-bottom: 1.5rem;
+  h2 { font-size: .95rem; margin: 0 0 .4rem; padding: 0; }
+  button { display: flex; justify-content: space-between; gap: .75rem; width: 100%; padding: .25rem .6rem; border: 0; border-radius: 8px;
+    background: transparent; color: $body-color; font-size: .85rem; line-height: 1.4; text-align: left;
+    &:hover { color: $site-accent; }
+    &[aria-pressed="true"] { background: $site-accent-soft; color: $site-accent; font-weight: 600; }
+    &:disabled { color: $site-muted; opacity: .55; } }
+  .count { color: $site-muted; font-variant-numeric: tabular-nums; } }
 .listing-no-matching { color: $site-muted; padding: 1rem 0; }
 
 #quarto-margin-sidebar { padding-top: 1.5rem; }
@@ -131,6 +148,7 @@ div.quarto-about-solana h1.title { font-family: $headings-font-family; font-weig
   h3 { font-size: 1.05rem; line-height: 1.35; margin: 0 0 .5rem; }
   p { margin: 0 0 .5rem; font-size: .9rem; line-height: 1.55; }
   // Seluruh kartu bisa diklik: area tautan judul menutupi kartu.
+  .article-tags { display: flex; flex-wrap: wrap; gap: .4rem; }
   .card-link { color: inherit; text-decoration: none; &::after { content: ""; position: absolute; inset: 0; border-radius: 10px; } }
   &:hover .card-link { color: $site-accent; }
   .card-link:focus-visible { outline: none; &::after { outline: 3px solid $site-amber; outline-offset: 2px; } }

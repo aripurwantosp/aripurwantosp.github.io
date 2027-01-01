@@ -3,6 +3,11 @@ title: "Research Projects"
 description: "Ongoing and completed research projects. Select Details to see funding, tasks, and outputs."
 toc: false
 page-layout: full
+include-after-body:
+  - text: |
+      <script src="../assets/category-filter.js"></script>
+resources:
+  - ../assets/category-filter.js
 aliases:
   - /projects/index.html
 listing:

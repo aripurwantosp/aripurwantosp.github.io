@@ -3,6 +3,7 @@
 # menentukan urutan tampil di halaman Publications.
 # date (opsional, "YYYY-MM-DD" atau "YYYY-MM") -> menentukan posisi di Updates di beranda.
 # Jenis: Journal Article | Proceedings | Book Chapter | Working Paper | Policy Paper | Preprint | Thesis
+# categories: [Jenis, topik utama, topik kedua (opsional)]. Daftar topik: README.md bagian Topik.
 # indonesian: true  -> menampilkan penanda [In Indonesian]
 
 - title: "The Nexus of Religion, Ethnicity, and Money: Understanding Political Violence Against Women in Eastern Indonesia"
@@ -10,7 +11,7 @@
   year: 2026
   date: "2026-06-30"
   venue: "AL-IHKAM: Jurnal Hukum & Pranata Sosial, 21(1), 29-56"
-  categories: [Journal Article, Family & Gender]
+  categories: [Journal Article, Gender & Civil Society]
   doi: "https://doi.org/10.19105/al-lhkam.v21i1.20065"
   url: "https://ejournal.uinmadura.ac.id/index.php/alihkam/article/view/20065"
   abstract: "The 2024 General Elections in Indonesia were marked by significant cases of Violence Against Women in Politics (VAWP), including in Eastern Indonesia. This study aims to present the Islamic Law and Christian Perspective as the dominant faiths in Eastern Indonesia, on women’s involvement in politics. It also explores how, in the context of the 2024 elections, religious identity, ethnicity, money, and non-indigenous sentiment have been weaponized to perpetuate VAWP in Eastern Indonesia. This is qualitative research, based on in-depth interviews with female politicians in Eastern Indonesia, particularly in East Nusa Tenggara and West Papua. This study reveals that both Islamic Law and Christian perspectives allow women to participate in politics in the region. However, female candidates in East Nusa Tenggara encountered psychological violence (where their religious affiliations and ethnic backgrounds were frequently weaponized against them) and economic violence (manifested through voters’ high demands for material inducements in exchange for electoral support). More interestingly, Muslim women candidates in predominantly Christian regions in West Papua were subjected to psychological violence linked to their religious identity and perceptions of being non-indigenous women. This study concludes that VAWP in Eastern Indonesia is highly complex, as the interplay of religious diversity, ethnic identities, money and issues concerning non-indigenous sentiment intensifies its manifestations. These dynamics leave women politicians particularly vulnerable, especially in the absence of sufficient protective mechanisms. This study suggests the need for comprehensive legislation to address violence against women in politics (VAWP) at both national and local levels."
@@ -30,7 +31,7 @@
   authors: "Puguh Prasetyoputra, Yovita Isnasari, <strong>Ari Purwanto Sarwo Prasojo</strong>, Iwan Hermawan"
   year: 2026
   venue: "Statistics, Optimization & Information Computing, 15(1), 93-127"
-  categories: [Journal Article, Social Data Science]
+  categories: [Journal Article, Demographic Change & Inequality]
   doi: "https://doi.org/10.19139/soic-2310-5070-2852"
   url: "http://www.iapress.org/index.php/soic/article/view/2852"
   pdf: "pdf/prasetyoputra-2026-financial-inclusion.pdf"
@@ -52,7 +53,7 @@
   authors: "<strong>Ari Purwanto Sarwo Prasojo</strong>, Dewi Harfina, Yulinda Nurul Aini, Riza Fatma Arifa, Lestari Agusalim, Puguh Prasetyoputra"
   year: 2025
   venue: "ResearchGate"
-  categories: [Preprint, Social Demography]
+  categories: [Preprint, Demographic Change & Inequality]
   doi: "https://doi.org/10.13140/RG.2.2.34426.35522"
   abstract: "This study approaches the issue of NEET status among Generation Z in Indonesia as a systemic issue, challenging prevailing individual-centered narratives that often dominate the discussion. We employed a multilevel approach that utilizes a two-level linear probability model to examine how digital connectivity, educational infrastructure, and labor market conditions influence youth transitions from education to employment. The study utilizes pooled data from the August rounds of the National Labor Force Surveys (Sakernas) for 2023-2024. The results indicate that digital connectivity reduces the risk of being a NEET in both age groups, particularly among younger adolescents, with the strongest effect observed in high-density non-metropolitan areas. Upper secondary education provision demonstrates mixed effects: a higher teacher-to-population ratio reduces the risk of NEETs in the younger cohort but increases it in the older cohort, highlighting a misalignment between education and labor market demands. Job vacancies reduce NEET risk for older cohorts, whereas higher minimum wages increase NEET risk for both cohorts, due to increased barriers to entry-level employment. Individual characteristics, including gender and migrant status, moderate these effects. The findings underscore the necessity for geographically targeted policies that integrate digital infrastructure investment, align education with labor market needs, and address youth-specific characteristics to improve youth transitions in Indonesia."
   bibtex: |
@@ -69,7 +70,7 @@
   year: 2025
   date: "2025-04-01"
   venue: "IOP Conference Series: Earth and Environmental Science, 1479(1), 012047"
-  categories: [Proceedings, Population & Environment]
+  categories: [Proceedings, Vulnerability & Disaster Resilience]
   doi: "https://doi.org/10.1088/1755-1315/1479/1/012047"
   abstract: "This study examines community interactions with mangroves as a nature-based solution in Southern Bali, focusing on awareness levels, participation in coastal management, and factors influencing engagement. Key findings include: 1. Demographic variations in mangrove awareness, with younger and more educated individuals showing higher awareness levels. 2. Occupational differences in awareness, with those directly dependent on coastal resources demonstrating greater understanding. 3. Critical role of disaster risk reduction (DRR) training in fostering community participation in coastal management activities. 4. Strong correlation between awareness of coastal zoning policies and engagement in ecological restoration efforts. 5. Weaker influence of general awareness about management plans or penalties on participation. The research highlights the need for targeted educational programs, community-based initiatives, and participatory approaches to enhance mangrove conservation and sustainable coastal management. By addressing demographic disparities and leveraging effective training methods, communities can be empowered to actively contribute to preserving these vital ecosystems, ultimately enhancing coastal resilience. The study underscores the importance of a multifaceted approach to community engagement in mangrove conservation, combining formal education, practical training, and awareness-raising initiatives tailored to local contexts."
   bibtex: |
@@ -90,7 +91,7 @@
   year: 2025
   date: "2025-06"
   venue: "Asian Women, 41(2), 43-74"
-  categories: [Journal Article, Family & Gender]
+  categories: [Journal Article, Gender & Civil Society]
   doi: "https://doi.org/10.14431/aw.2025.6.41.2.43"
   bibtex: |
     @article{dewi2025non,
@@ -108,7 +109,7 @@
   authors: "<strong>Ari Purwanto Sarwo Prasojo</strong>"
   year: 2024
   venue: "Seminar Nasional Official Statistics, 2024(1), 101-110"
-  categories: [Proceedings, Population Data Science]
+  categories: [Proceedings, Methods & Population Data, Demographic Change & Inequality]
   indonesian: true
   doi: "https://doi.org/10.34123/semnasoffstat.v2024i1.2021"
   url: "https://prosiding.stis.ac.id/index.php/semnasoffstat/article/view/2021"
@@ -131,7 +132,7 @@
   authors: "Gusti Ayu Ketut Surtiari, Syarifah Aini Dalimunthe, Abdul Fikri Angga Reksa, Dicky Pelupessy, <strong>Ari Purwanto Sarwo Prasojo</strong>, Yasuhito Jibiki, Taro Arikawa"
   year: 2024
   venue: "International Journal of Disaster Management, 6(3), 291-312"
-  categories: [Journal Article, Population & Environment]
+  categories: [Journal Article, Vulnerability & Disaster Resilience]
   doi: "https://doi.org/10.24815/ijdm.v6i2.34523"
   url: "https://jurnal.usk.ac.id/IJDM/article/view/34523"
   abstract: "This paper aims to seek a deeper understanding of the intention to use Virtual Reality (VR)/ Augmented Reality (AR) to strengthen disaster risk reduction using the technology acceptance model (TAM) among people at risk of a tsunami. Kuta, Bali, Indonesia, was selected as a case study due to its high tsunami risk and dense tourism activities. Data is collected by interviewing 148 households living along the coast who were selected purposively based on the hazard map of the tsunami and the location of tsunami drills in the past, including the proportion of migrants and non-migrants. Studies show that technology is needed to better prepare for future tsunami risks. Despite having experience in tsunami drills, understanding evacuation routes still needs to improve. People perceived VR/AR could provide integrated knowledge and information about tsunamis, including evacuation routes and shelters. Moreover, the VR/AR technology is also perceived to complement existing knowledge and information about coastal protection generated from ecosystem services. The result shows that the intention to use VR/AR is described by the perceived usefulness and perceived ease of use. Significant differences appear among different age groups and are not merely based on migrant's status. This study has an essential impact on policymakers, particularly in proposing the implementation of VR/AR to plan disaster risk reduction effectively."
@@ -151,8 +152,9 @@
   authors: "Andhika Ajie Baskoro, Puguh Prasetyoputra, Luh Kitty Katherina, <strong>Ari Purwanto Sarwo Prasojo</strong>, Ardanareswari Ayu Pitaloka"
   year: 2024
   venue: "Social Indicators Research, 175(3), 1099-1130"
-  categories: [Journal Article, Family & Gender]
+  categories: [Journal Article, Demographic Change & Inequality]
   doi: "https://doi.org/10.1007/s11205-023-03277-5"
+  code: "https://github.com/aripurwantosp/data-and-code-for-resilience-garment-workers-families-economic-hardship-covid19-pandemic-indonesia"
   abstract: "The Covid-19 pandemic has exerted enormous economic stressors on garment workers in the form of income decline, furlough, and layoffs, affecting their families. However, research on family resilience among garment workers is limited, particularly in Indonesia. This study examines the factors associated with the resilience of garment workers’ families. We used a complementary mixed-methods approach to analyze data from the 2021 Family and Community Resilience Survey. To enrich the study, we also performed 23 in-depth interviews and two focus group discussions in Bogor and Bandung Regencies. We assess family resilience as their current status in resolving their most disruptive stressor. We fitted a multinomial logistic regression model and assessed the relative variable importance, with socio-economic characteristics, social assistance, and family organizational factors as groups of explanatory variables. Less than half of the families (46.67%) overcame their most significant stressor. Regression analysis shows that wealth index, cash assistance, and role in the family are the three most contributing variables. Qualitative results underscore the importance of economic resources or access to cash assistance during the Covid-19 pandemic. However, reliance on Emok Bank or other informal lenders can create new stressors due to their high-interest rates. This option is common among garment workers, who usually cannot access the government’s assistance as many are migrants. The study emphasizes the need to strengthen formal social protection systems, especially for vulnerable populations like garment workers, to protect them from future crises."
   bibtex: |
     @article{baskoro2024understanding,
@@ -170,7 +172,7 @@
   authors: "Kurniawati Hastuti Dewi, Ade Latifa, Nur Iman Subono, Wahyu Prasetyawan, <strong>Ari Purwanto Sarwo Prasojo</strong>"
   year: 2023
   venue: "Asian Journal of Women’s Studies, 29(4), 506-530"
-  categories: [Journal Article, Family & Gender]
+  categories: [Journal Article, Gender & Civil Society]
   doi: "https://doi.org/10.1080/12259276.2023.2285395"
   bibtex: |
     @article{dewi2023dia,
@@ -188,7 +190,7 @@
   authors: "Ani Budi Astuti, Nur Iriawan, Suci Astutik, Viera Wardhani, <strong>Ari Purwanto Sarwo Prasojo</strong>, Tiza Ayu Virania"
   year: 2023
   venue: "Science and Technology Indonesia, 8(1), 71-83"
-  categories: [Journal Article, Population & Health]
+  categories: [Journal Article, Population Health & Mortality, Methods & Population Data]
   doi: "https://doi.org/10.26554/sti.2023.8.1.71-83"
   url: "https://sciencetechindonesia.com/index.php/jsti/article/view/663"
   abstract: "Statistical modeling is one of the most important activities in Statistics in order to simplify complex problems in society, to make it easy, simple, and useful. The perspective of statistical modeling is very useful for society in various fields. Probabilistic-based statistical modeling concept is strongly influenced by the shape of the data distribution, data validity, and data availability. Bayesian concept approach in the statistical modeling has advantages compared to the non-Bayesian approach, which is any sample and any distribution of the data and in this case it often occurs in data in the community. In particular, the Bayesian mixture concept discusses the Bayesian approach with data specifications having a mixture (multimodal) distribution. Diabetes Mellitus (DM) is a disease that is not contagious but the side effects are very dangerous for humans and require large costs to handle. Indonesia ranks seventh in the world for the number of DM sufferers and it is estimated that in 2045, the number of DM sufferers in Indonesia will reach approximately 16.7 million people. Mitigation of DM disease in various regions in Indonesia continues to be pursued, including Malang regions. One of the efforts made is through the statistical modeling perspective of the Bayesian approach which can be used for efforts to control, prevent, treat, and overcome DM. The purpose of the study was to build a suitable Bayesian model for DM cases in Malang regions in order to map the DM case areas in Malang. The results showed that in each district area in the city of Malang it was divided into three groups based on the severity of DM sufferers. The three groups are DM sufferers in the categories of not yet severe, moderate, and severe with the model validation indicator using the smallest Kolmogorov-Smirnov value. Sukun District and Klojen District in the Malang region are two districts that need serious attention from the local government of Malang City in dealing with DM cases. Through the perspective of Bayesian statistical modeling, DM cases in five districts in the Malang area showed a mixture distribution with a different number of mixture components as the basis for regional mapping."
@@ -208,9 +210,10 @@
   authors: "<strong>Ari Purwanto Sarwo Prasojo</strong>"
   year: 2022
   venue: "Jurnal Aplikasi Statistika & Komputasi Statistik, 14(2), 49-62"
-  categories: [Journal Article, Social Data Science]
+  categories: [Journal Article, Demographic Change & Inequality, Methods & Population Data]
   indonesian: true
   doi: "https://doi.org/10.34123/jurnalasks.v14i2.360"
+  code: "https://github.com/aripurwantosp/job-turnover-gtrends"
   bibtex: |
     @article{prasojo2022pandemi,
       author = {Prasojo, Ari Purwanto Sarwo},
@@ -227,7 +230,7 @@
   authors: "P. Prasetyoputra, <strong>Ari Purwanto Sarwo Prasojo</strong>, M. Y. Sitohang, A. S. Rahadian, M. W. Ghani"
   year: 2022
   venue: "IOP Conference Series: Earth and Environmental Science, 977(1), 012104"
-  categories: [Proceedings, Population & Health]
+  categories: [Proceedings, Population Health & Mortality]
   doi: "https://doi.org/10.1088/1755-1315/977/1/012104"
   abstract: "Despite great improvements in childhood mortality in the past several decades, many Indonesian children did not surpass their fifth birthday. This paper investigates the social and environmental determinants of under-five (U-5) mortality in Indonesia. By utilising the most recent Indonesia Demographic and Health Survey (IDHS) in 2017, we fitted survival regression models to the data. We observed that maternal smoking (aHR = 2.15, 95% CI = 1.15–4.03), maternal age (aHR = 2.48, 95% CI = 1.43–4.30), and maternal employment status (aHR = 1.68, 95% CI = 1.34–2.11) correspond to shorter lives of U-5 children. Conversely, we found that higher maternal education (aHR = 0.50, 95% CI = 0.29–0.87) corresponds to better child survival. Improved household sanitation also negatively associated with child mortality, albeit statistically insignificant at 5% (aHR = 0.78, 95% CI = 0.60–1.01). These associations hold after we take into account proximate and biological correlates. These findings corroborate extant literature that living environment (not only socio-economic and demographic factors) plays a prominent role in determining child survival. Hence, increasing access to and reducing the rural-urban gap related to improved sanitation facilities and curtailing smoking prevalence are paramount in further curbing child mortality."
   bibtex: |
@@ -247,8 +250,9 @@
   authors: "Syarifah Aini Dalimunthe, Intan Adhi Perdana Putri, <strong>Ari Purwanto Sarwo Prasojo</strong>"
   year: 2022
   venue: "Assessing, Mapping and Modelling of Mangrove Ecosystem Services in the Asia-Pacific Region, 167-181. Springer Nature Singapore"
-  categories: [Book Chapter, Population & Environment]
+  categories: [Book Chapter, Vulnerability & Disaster Resilience]
   doi: "https://doi.org/10.1007/978-981-19-2738-6_9"
+  code: "https://github.com/aripurwantosp/blue-carbon"
   abstract: "In June 2019, during the UNFCCC meeting, Indonesia pledged to reduce carbon emissions by adopting “blue carbon.” The term refers to the role of the vegetated coastal ecosystem (mangroves, seagrass, brackish, and phytoplankton ecosystems) to mitigate anthropogenic CO2 emission. Indonesia has the most extensive coverage of mangroves in the world. Its mangrove forest contains 3.14 billion metric tons of carbon. However, continuing and alarming destruction has consequences in obstructing the current carbon emission reduction and climate change mitigation effort. News media articles on ecosystem services are considered critical information for public opinion building processes because media provides and creates images and supports the initiative. This chapter aims to seek the answer to the following research questions: how is blue carbon covered in Indonesia’s leading online media outlet and what does this coverage imply for the public opinion building process regarding the blue carbon initiative? In the past decade, news coverage on mangrove ecosystem services was successfully conveying tsunami risk reduction messages. This study will investigate online news media coverage to analyze mangrove’s existing media representation as a “blue carbon champion” using qualitative content analysis. Online media coverage in the Indonesian language was collected from June 2019 to February 2021 under the term “karbon biru” (English: blue carbon) and “blue carbon.” The sample consists of articles from national online media outlets which scraped from Google News. The result is likely to show how news coverage on “blue carbon” represents a potential risk for the societal acceptance of blue carbon initiatives. As society is increasingly reliant upon the media to inform them, public opinion building processes regarding mangroves’ potential for a “blue carbon champion” required a novel discourse. Heavy coverage on mangroves as a carbon sink and frequent scientific jargon usage associated with blue carbon need to be reshaped."
   bibtex: |
     @incollection{dalimunthe2022depicting,
@@ -265,9 +269,10 @@
   authors: "<strong>Ari Purwanto Sarwo Prasojo</strong>"
   year: 2022
   venue: "Master’s thesis, Universitas Indonesia"
-  categories: [Thesis, Population & Health]
+  categories: [Thesis, Population Health & Mortality]
   indonesian: true
   url: "https://psb.feb.ui.ac.id/index.php?p=show_detail&id=80697&keywords=#gsc.tab=0"
+  code: "https://github.com/aripurwantosp/tesis-dlrt-mortalitas"
   bibtex: |
     @mastersthesis{prasojo2022hubungan,
       author = {Prasojo, Ari Purwanto Sarwo},
@@ -281,8 +286,9 @@
   authors: "<strong>Ari Purwanto Sarwo Prasojo</strong>, G. A. K. Surtiari, P. Prasetyoputra"
   year: 2021
   venue: "Journal of Physics: Conference Series, 1869(1), 012148"
-  categories: [Proceedings, Population & Environment]
+  categories: [Proceedings, Vulnerability & Disaster Resilience]
   doi: "https://doi.org/10.1088/1742-6596/1869/1/012148"
+  code: "https://github.com/aripurwantosp/humlossesdeaths"
   abstract: "The increasing number of disasters in Indonesia exerts significant economic loss and human casualties, whereas Indonesia has focused on disaster risk reduction. Recent studies are lacking to explore how economic growth influences the impact of disasters. This paper aims to seek a deeper understanding of how welfare that represented by the human development index influences the impact of disaster on the people. We implement the concept of welfare and risk reduction as an approach to analyze disaster and welfare data with a focus on flood events in 2008-2018. We obtained the data from BNPB and Statistics Indonesia. We fitted a multivariable negative binomial regression with ‘human losses from deaths’ as the outcome and provincial Human Development Index (HDI) and provincial gross domestic product (GDP). The results suggest that Provincial HDI is negatively significant associated with human losses from deaths. However, GDP was also found to be positively significant associated, albeit less strongly, with human losses from deaths. These associations bring about potentially significant policy implications."
   bibtex: |
     @inproceedings{prasojo2021impact,
@@ -301,10 +307,11 @@
   authors: "Tiodora Hadumaon Siagian, <strong>Ari Purwanto Sarwo Prasojo</strong>"
   year: 2021
   venue: "Seminar Nasional Official Statistics, 2020(1), 1032-1040"
-  categories: [Proceedings, Population Data Science]
+  categories: [Proceedings, Methods & Population Data]
   indonesian: true
   doi: "https://doi.org/10.34123/semnasoffstat.v2020i1.591"
   url: "https://prosiding.stis.ac.id/index.php/semnasoffstat/article/view/591"
+  code: "https://github.com/aripurwantosp/abmcovid-19seir"
   bibtex: |
     @inproceedings{siagian2021agent,
       author = {Siagian, Tiodora Hadumaon and Prasojo, Ari Purwanto Sarwo},
@@ -322,7 +329,7 @@
   authors: "Gusti Ayu Ketut Surtiari, Haning Romdiati, Luh Kitty Katherina, Dwiyanti Kusumaningrum, <strong>Ari Purwanto Sarwo Prasojo</strong>"
   year: 2020
   venue: "Masyarakat Indonesia, 46(1), 1-14"
-  categories: [Journal Article, Social Demography]
+  categories: [Journal Article, Demographic Change & Inequality]
   indonesian: true
   url: "https://jmi.ipsk.lipi.go.id/index.php/jmiipsk/article/view/870/574"
   bibtex: |
@@ -340,7 +347,7 @@
   authors: "<strong>Ari Purwanto Sarwo Prasojo</strong>, Yulinda Nurul Aini, Dwiyanti Kusumaningrum"
   year: 2020
   venue: "Jurnal Kependudukan Indonesia, Edisi Khusus, 21-26"
-  categories: [Journal Article, Social Demography]
+  categories: [Journal Article, Demographic Change & Inequality]
   indonesian: true
   bibtex: |
     @article{prasojo2020potensi,
@@ -355,7 +362,7 @@
   authors: "<strong>Ari Purwanto Sarwo Prasojo</strong>, Dwiyanti Kusumaningrum, Syarifah Aini Dalimunthe"
   year: 2020
   venue: "Lesson Learned: Riset Sosial Budaya dalam Pengendalian COVID-19, 141-174. Yayasan Pustaka Obor Indonesia"
-  categories: [Book Chapter, Social Data Science]
+  categories: [Book Chapter, Methods & Population Data]
   indonesian: true
   bibtex: |
     @incollection{prasojo2020trajektori,
@@ -371,7 +378,7 @@
   authors: "Sonny Bangkit Wijaya, <strong>Ari Purwanto Sarwo Prasojo</strong>"
   year: 2020
   venue: "Seminar Nasional Official Statistics, 2019(1), 407-415"
-  categories: [Proceedings, Social Demography]
+  categories: [Proceedings, Methods & Population Data]
   indonesian: true
   doi: "https://doi.org/10.34123/semnasoffstat.v2019i1.196"
   url: "https://prosiding.stis.ac.id/index.php/semnasoffstat/article/view/196"
@@ -392,7 +399,7 @@
   authors: "Intan Adhi Perdana Putri, Syarifah Aini Dalimunthe, <strong>Ari Purwanto Sarwo Prasojo</strong>"
   year: 2019
   venue: "Proceedings of the 2nd International Conference on Strategic and Global Studies (ICSGS 2018), 29-36"
-  categories: [Proceedings, Population & Environment]
+  categories: [Proceedings, Vulnerability & Disaster Resilience]
   doi: "https://doi.org/10.2991/icsgs-18.2019.5"
   bibtex: |
     @inproceedings{putri2019right,
@@ -409,8 +416,9 @@
   authors: "<strong>Ari Purwanto Sarwo Prasojo</strong>, Puguh Prasetyoputra"
   year: 2019
   venue: "IOP Conference Series: Materials Science and Engineering, 546(5), 052052"
-  categories: [Proceedings, Population Data Science]
+  categories: [Proceedings, Methods & Population Data]
   doi: "https://doi.org/10.1088/1757-899x/546/5/052052"
+  code: "https://github.com/aripurwantosp/psoks_fit_lognormal_wafm"
   abstract: "Lognormal distribution plays an essential role in the distribution modeling of right-skewed data in many areas. In social sciences, for instance, it can be used to model women’s age at first marriage pattern, a key indicator in studying fertility patterns. Distribution fitting is a fundamental and essential stage of data modeling before doing advancing the analysis. Kolmogorov-Smirnov (KS) distance is applicable as maximum goodness-of-fit (GOF) estimators for distribution parameters. Minimizing KS distance is optimization problem. Particle swarm optimization (PSO) algorithm is a general optimizer that can handle various optimization problems. This study assesses the characteristics of minimum KS distance estimator for lognormal distribution parameters. KS distance estimators were obtained via optimization using the PSO algorithm, so the combination of these is called the PSO-KS algorithm. We conducted a simulation to assess the performance of PSO-KS, Maximum Likelihood (MLE), Method of Moment (MME). The bias and mean square error (MSE) of point estimators were used in simulation to assess the characteristics of estimators. Meanwhile, MSE of distribution fitting, KS distance, and log-likelihood value were used to evaluate the GOF characteristics. Moreover, we demonstrated the performance of the algorithm by implementing it to women’s age at first marriage data in Indonesia. The results show that based on the bias and MSE properties, the PSO-KS point estimators yield similar characteristics with MLE, but better than MME. From the GOF perspective, PSO-KS outperforms in MSE of distribution fitting and KS distance, but not in log-likelihood value. We also observed these patterns in the women’s age at first marriage data. The contributions of this study are two-fold, first to assess the PSO-KS algorithm in the lognormal distribution case. Second, it implements the algorithm on women’s age at first marriage data, which has broad social, economic, and public health implications."
   bibtex: |
     @inproceedings{prasojo2019pso,
@@ -429,7 +437,7 @@
   authors: "Ali Abdurrahim, Deny Hidayati, Intan Adhi Perdana Putri, <strong>Ari Purwanto Sarwo Prasojo</strong>, Herry Yogaswara"
   year: 2019
   venue: "The 6th Annual Scientific Meeting on Disaster Research 2019: International Conference on Disaster Management Proceeding Book, 1, 147-159"
-  categories: [Proceedings, Population & Environment]
+  categories: [Proceedings, Vulnerability & Disaster Resilience]
   abstract: "Floods and haze are the two dominant types of disasters that often occur in Jambi Province, Indonesia. Rural communities exposed directly to the two disasters have made every effort to deal with these calamities. This paper aims to analyze the resilience of communities in rural areas of Jambi Province in the face of floods and haze caused by land and forest fires. It is based on the research that had been conducted over four years (2015-2018) with qualitative methods FGD, in-depth interviews, and field observation activities and quantitative methods (survey questionnaires for 200 households in 2016). This research showed levels of community resilience varied according to disaster types. For floods with slow onset characteristics, rural communities have adequate capacity to deal with this disaster with the resilience level at the stage of adaptation. However, for haze caused by forest fires, the level of resilience that can be achieved by the community is quite low. Based on these lessons learned together with the modification of relevant theories and frameworks, researchers offer a model of community resilience to disasters that can be used by various parties to analyze community resilience and alternative solutions that can be taken, particularly the provision of policy/program support."
   bibtex: |
     @inproceedings{abdurrahim2019community,
@@ -446,7 +454,7 @@
   authors: "Gusti Surtiari, Luh Katherina, Lengga Pradipta, Dwiyanti Kusumaningrum, <strong>Ari Purwanto Sarwo Prasojo</strong>, Puji Hastuti"
   year: 2019
   venue: "The 6th Annual Scientific Meeting on Disaster Research 2019: International Conference on Disaster Management Proceeding Book, 1, 206-221"
-  categories: [Proceedings, Population & Environment]
+  categories: [Proceedings, Vulnerability & Disaster Resilience]
   abstract: "Building community resilience is gaining its importance due to the increasing uncertainty of magnitude and impact of floods. Studies of community resilience have been conducted over decades, but the gap is remaining persist particularly to link the complexity of the two concepts of community and resilience which working across scales. Studies find that social learning is an important aspect for community resilience to bridge those concepts. The question is how does community learn to be resilience and to what extent social learning occurs across scales. This paper aims at exploring the social learning at the vulnerable community by considering resources, actions and disaster risk governance. Vulnerable communities in Surabaya and Medan are selected as case studies and the analysis is based on field-studies in 2015-2018. The results show that social learning in two case studies is diverse referring to the risk perception and to formal flood protection and flood risk governance. A better preparedness is found in the community that have no access to formal flood protection while less preparedness found in the community that perceived that preparedness is the responsibility of government. To conclude, we recommend the need to consider multilevel learning process in order to optimize building resilience."
   bibtex: |
     @inproceedings{surtiari2019augmented,

@@ -4,7 +4,7 @@ const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replac
 %>
 <div class="list article-list">
 <% for (const item of items) { %>
-<article class="article-item" <%= metadataAttrs(item) %>>
+<article class="article-item" data-type="<%= esc((item.categories || [])[0] || "") %>" data-topics="<%= esc((item.categories || []).slice(1).join("|")) %>" <%= metadataAttrs(item) %>>
 <div class="year listing-year"><%= item.year %></div>
 <div>
 <h3 class="listing-title"><%= esc(item.title) %><% if (item.indonesian) { %> <span class="lang-note">[In Indonesian]</span><% } %></h3>

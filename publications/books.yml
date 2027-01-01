@@ -2,6 +2,7 @@
 # Semua sampul di covers/ saat ini SAMPUL SEMENTARA. Ganti dengan sampul asli.
 # Field opsional: isbn, url, pdf, summary, indonesian (true -> penanda [In Indonesian])
 # date (opsional, "YYYY-MM-DD" atau "YYYY-MM") -> menentukan posisi di Updates di beranda.
+# categories: [Book, topik utama, topik kedua (opsional)]. Daftar topik: README.md bagian Topik.
 # Untuk bab dalam buku suntingan: isi chapter (judul bab) dan editors; authors = penulis bab.
 
 - title: "Menjadi Pemuda di Zaman yang Tak Mudah: Kompleksitas, Kerentanan, dan Upaya Menemukan Arah"
@@ -10,6 +11,7 @@
   editors: "M. W. Ghani, A. Afriansyah"
   year: 2025
   publisher: "Cantrik Pustaka"
+  categories: [Book, Demographic Change & Inequality]
   isbn: "978-623-139-102-5"
   url: https://gerai.cantrikpustaka.com/product/menjadi-pemuda/
   image: "covers/2025-menjadi-pemuda-di-zaman-yang-tak-mudah.jpg"
@@ -19,6 +21,7 @@
   authors: "Kurniawati Hastuti Dewi, Ade Latifa, Nur Iman Subono, <strong>Ari Purwanto Sarwo Prasojo</strong>, Wahyu Prasetyawan"
   year: 2024
   publisher: "Penerbit Buku Kompas"
+  categories: [Book, Gender & Civil Society]
   isbn: "978-623-160-687-7"
   url: "https://www.gramedia.com/products/masyarakat-sipil-setara-gender-meneropong-ornop-perempuan-pascareformasi"
   image: "covers/2024-masyarakat-sipil-setara-gender.avif"
@@ -28,6 +31,7 @@
   authors: "Ali Yansyah Abdurrahim, Deny Hidayati, Intan Adhi Perdana Putri, Herry Jogaswara, <strong>Ari Purwanto Sarwo Prasojo</strong>"
   year: 2020
   publisher: "Yayasan Pustaka Obor Indonesia"
+  categories: [Book, Vulnerability & Disaster Resilience]
   isbn: "978-623-321-014-0"
   url: "https://obor.or.id/Resiliensi-Penduduk-Menghadapi-Perubahan-Lingkungan-yang-Berdampak-pada-Bencana"
   image: "covers/2020-resiliensi-penduduk.png"
@@ -37,6 +41,7 @@
   authors: "Anggi Afriansyah, Dini Dwi Kusumaningrum, Andhika Ajie Baskoro, <strong>Ari Purwanto Sarwo Prasojo</strong>"
   year: 2019
   publisher: "Yayasan Pustaka Obor Indonesia"
+  categories: [Book, Demographic Change & Inequality]
   isbn: "978-602-433-884-8"
   url: "https://obor.or.id/pendidikan-sebagai-jalan-terang"
   image: "covers/201920-pendidikan-jalan-terang.png"
@@ -46,6 +51,7 @@
   authors: "Haning Romdiati, Gusti Ayu Ketut Surtiari, Luh Kitty Katherina, Dwiyanti Kusumaningrum, <strong>Ari Purwanto Sarwo Prasojo</strong>"
   year: 2019
   publisher: "Yayasan Pustaka Obor Indonesia"
+  categories: [Book, Demographic Change & Inequality]
   isbn: "978-602-433-878-7"
   url: "https://obor.or.id/Orang-Asli-Papua"
   image: "covers/201920-orang-asli-papua.png"
@@ -55,6 +61,7 @@
   authors: "Gusti Surtiari, Deny Hidayati, Fadjri Alihar, Inayah Hidayati, Syarifah Dalimunthe, Intan Adhi Perdana Putri, Luh Katherina, Ali Abdurrahim, Lengga Pradipta, Dwiyanti Kusumaningrum, Puji Hastuti, <strong>Ari Purwanto Sarwo Prasojo</strong>"
   year: 2019
   publisher: "Pusat Penelitian Kependudukan LIPI"
+  categories: [Book, Vulnerability & Disaster Resilience]
   isbn: "978-623-90973-0-1"
   url: "https://www.researchgate.net/publication/333745346_Laporan_Kaji_Cepat_Penanganan_Pasca_Bencana_Di_Palu_Sigi_dan_Donggala_Pemulihan_Tempat_Tinggal_dan_Penghidupan"
   image: "covers/2019-kaji-cepat-palu.png"
@@ -64,6 +71,7 @@
   authors: "Samingun Handoyo, <strong>Ari Purwanto Sarwo Prasojo</strong>"
   year: 2017
   publisher: "UB Press"
+  categories: [Book, Methods & Population Data]
   isbn: "6024322046, 9786024322045"
   url: "https://books.google.co.id/books/about/Sistem_Fuzzy_Terapan_dengan_Software_R.html?id=wlhVDwAAQBAJ&redir_esc=y"
   image: "covers/2017-sistem-fuzzy-terapan.png"

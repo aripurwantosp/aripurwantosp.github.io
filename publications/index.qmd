@@ -3,11 +3,19 @@ title: "Publications"
 description: "Books and papers: journal articles, proceedings, book chapters, working papers, and more."
 toc: false
 page-layout: full
+include-after-body:
+  - text: |
+      <script src="../assets/category-filter.js"></script>
+resources:
+  - ../assets/category-filter.js
 listing:
   - id: book-list
     contents: books.yml
     template: book-listing.ejs
     sort: "year desc"
+    categories: true
+    sort-ui: false
+    filter-ui: false
     page-size: 100
   - id: paper-list
     contents: papers.yml

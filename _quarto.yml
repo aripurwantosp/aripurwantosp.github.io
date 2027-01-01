@@ -52,7 +52,7 @@ website:
 
   page-footer:
     border: false
-    left: "© 2026 Ari Purwanto Sarwo Prasojo"
+    left: "© 2027 Ari Purwanto Sarwo Prasojo"
     right:
       - text: RSS
         href: blog/index.xml

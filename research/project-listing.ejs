@@ -5,7 +5,7 @@ const rows = [["Original title", "original-title"], ["Summary", "summary"], ["Pr
 %>
 <div class="list article-list project-list">
 <% for (const item of items) { %>
-<article class="article-item" <%= metadataAttrs(item) %>>
+<article class="article-item" data-topics="<%= esc((item.categories || []).join("|")) %>" <%= metadataAttrs(item) %>>
 <div class="year listing-period"><%= esc(item.period) %></div>
 <div>
 <h3 class="listing-title"><%= esc(item.title) %></h3>
